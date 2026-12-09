@@ -1,0 +1,52 @@
+/* KUL-SPAW: warstwa efektów (GSAP + ScrollTrigger + Lenis).
+   Wszystko tutaj działa tylko wtedy, gdy <html> ma klasę "v2" (jest wpisana w site/index.html).
+   Zasada: ten arkusz niczego nie ukrywa. Elementy chowa dopiero efekty.js, gdy GSAP naprawdę wystartuje.
+   Bazowe odsłanianie (.pokaz, .wjedz) wyłączają dopiero klasy "v2-gsap" i "v2-hero", które dodaje efekty.js,
+   więc bez JavaScriptu albo bez bibliotek strona zachowuje się dokładnie jak wersja 1. */
+
+/* --- płynne przewijanie (Lenis) --- */
+html.v2.lenis{scroll-behavior:auto}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* --- bazowe odsłanianie zastępuje GSAP --- */
+.v2.v2-gsap .pokaz{opacity:1;transform:none;transition:none}
+.v2.v2-gsap .atuty li,.v2.v2-gsap .kroki li{transition:none}
+.v2.v2-gsap .usluga{transition:box-shadow .25s ease,border-color .25s ease}
+.v2.v2-hero .baner .wjedz{animation:none}
+.v2.v2-gsap .ciezarki i{opacity:1;transform:none;transition:none}
+/* po wejściu elementu wracają jego zwykłe przejścia (najazd myszą) */
+.v2.v2-gsap .atuty li.v2-wszedl{transition:border-color .25s ease,transform .25s ease}
+.v2.v2-gsap .kroki li.v2-wszedl{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.v2.v2-gsap .usluga.v2-wszedl{transition:box-shadow .25s ease,border-color .25s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+/* na komputerze z myszą przechyłem kart steruje GSAP, więc CSS nie może wygładzać transformacji drugi raz */
+.v2.v2-gsap.v2-kursor .usluga.v2-wszedl{transition:box-shadow .25s ease,border-color .25s ease}
+.v2.v2-kursor .przycisk.duzy{transition:background .15s ease,box-shadow .2s ease}
+
+/* --- nagłówki dzielone na słowa i znaki --- */
+.v2 .v2-slowo{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.v2 .v2-slowo>span,.v2 .v2-znak{display:inline-block;will-change:transform}
+
+/* --- baner: poświata za kursorem i zapas zdjęcia na paralaksę --- */
+.v2 .baner-tresc{position:relative;z-index:1}
+.v2-poswiata{position:absolute;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;pointer-events:none;z-index:0;opacity:0;
+  background:radial-gradient(circle,rgba(255,106,19,.24),rgba(255,106,19,.07) 38%,rgba(255,106,19,0) 64%);mix-blend-mode:screen}
+@media (min-width:981px){
+  .v2.v2-kursor .slajdy{inset:-7% 0}
+}
+
+/* --- karty: reflektor pod kursorem --- */
+.v2 .usluga>*:not(.v2-reflektor){position:relative;z-index:1}
+.v2 .usluga .v2-reflektor{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .35s ease;
+  background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(255,106,19,.17),rgba(255,106,19,0) 66%)}
+.v2 .usluga.mocna .v2-reflektor{background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.13),rgba(255,255,255,0) 66%)}
+.v2.v2-kursor .usluga:hover .v2-reflektor{opacity:1}
+.v2.v2-kursor .usluga{will-change:transform}
+
+/* --- iskry po kliknięciu głównych przycisków (KUL-SPAW = spawanie) --- */
+.v2-iskra{position:fixed;left:0;top:0;width:14px;height:2.5px;margin:-1.25px 0 0 -7px;border-radius:2px;background:#ff6a13;pointer-events:none;z-index:90;transform-origin:50% 50%}
+.v2-iskra:nth-child(odd){background:#ffc48a}
+
+/* --- taśmą steruje JS (prędkość przewijania), animacja CSS zostaje jako zapas bez JS --- */
+.v2 .tasma-tor{will-change:transform}

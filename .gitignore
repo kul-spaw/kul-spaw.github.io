@@ -1,0 +1,11 @@
+# wyniki budowania (kopia w jednym pliku do pokazania)
+dist/
+# śmieci narzędzi
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+# podgląd animacji budowany lokalnie
+animacja/podglad.html

@@ -1,0 +1,35 @@
+# Publikuje folder site/ jako stronę GitHub Pages po każdej zmianie na gałęzi main.
+# Jednorazowo w repozytorium: Settings -> Pages -> Source: GitHub Actions.
+name: Publikacja strony
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publikacja:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.wdrozenie.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testy zaplecza rezerwacji
+        run: node tests/test_zaplecza.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: wdrozenie
+        uses: actions/deploy-pages@v4
