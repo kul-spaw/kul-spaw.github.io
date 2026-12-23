@@ -56,7 +56,7 @@ Po każdej zmianie kodu skryptu: Wdróż, Zarządzaj wdrożeniami, ikona ołówk
 |---|---|---|
 | `KALENDARZ_ID` | nie | Identyfikator kalendarza na rezerwacje. Puste = główny kalendarz konta. Zalecany osobny kalendarz „Rezerwacje”. |
 | `EMAIL_SERWISU` | nie | Adres, na który przychodzą powiadomienia. Puste = adres konta, na którym działa skrypt. |
-| `EMAIL_DO_KLIENTA` | nie | `nie` wyłącza e-mail z potwierdzeniem dla klienta. Domyślnie włączony, gdy klient poda adres. |
+| `EMAIL_DO_KLIENTA` | nie | `nie` wyłącza e-mail z potwierdzeniem dla klienta. Formularz nie pyta o adres klienta, więc ten e-mail obecnie nie wychodzi. |
 | `SMSAPI_TOKEN` | nie | Token z panelu SMSAPI.pl. Bez niego SMS-y są wyłączone. |
 | `SMS_NUMER` | razem z tokenem | Numer serwisanta w formacie `48605238916`. |
 | `SMS_NADAWCA` | nie | Nazwa nadawcy zatwierdzona w panelu SMSAPI. |
@@ -92,19 +92,30 @@ termin i rodzaj usługi, bez danych klienta. Szczegóły zawsze są w e-mailu i 
 
 ## 6. Opinie na żywo z Google (opcjonalnie)
 
-Bez klucza strona pokazuje karty zapisane w pliku (imię, ocena, link do oryginału). Z kluczem przeglądarka gościa
-sama pobiera aktualną ocenę i do pięciu opinii z Google. Nie zużywa to żadnych limitów sztucznej inteligencji.
+Z kluczem strona przy każdym wejściu sama pobiera z Google ocenę, liczbę opinii i do pięciu opinii (wybiera je Google).
+Bez klucza, po wyczerpaniu limitu albo przy awarii Google pokazuje karty zapisane w pliku.
 
-1. W console.cloud.google.com utwórz projekt, podepnij konto rozliczeniowe i włącz dwie usługi:
-   „Maps JavaScript API” oraz „Places API (New)”.
-2. Utwórz klucz API. Ogranicz go: aplikacje, tylko adres strony (np. `https://twojadomena.pl/*`);
-   interfejsy, tylko dwie usługi z punktu 1.
-3. Ustaw dzienny limit zapytań (Quotas), np. 200 dziennie, żeby rachunek nie mógł urosnąć.
-4. Wpisz klucz w `CFG.google.klucz` w `site/index.html`.
+Robi to właściciel serwisu, na koncie Google serwisu, około 15 minut:
 
-Klucz jest widoczny w kodzie strony. To normalne dla tej usługi, dlatego ograniczenie do adresu strony z punktu 2
-jest obowiązkowe. Koszt zależy od aktualnego cennika Google Maps Platform; strona zapamiętuje wynik na czas wizyty,
-więc jedno wejście to najwyżej jedno zapytanie.
+1. W console.cloud.google.com utwórz projekt i konto rozliczeniowe **na firmę serwisu**. Google wymaga karty.
+   Płatnikiem musi być serwis: w Unii warunki Google pozwalają pokazywać te dane tylko firmie, której punkt opisują.
+2. Włącz dwie usługi: „Maps JavaScript API” oraz „Places API (New)”.
+3. Utwórz klucz API i ogranicz go. Aplikacje: witryny, tylko adres strony (`https://kul-spaw.github.io/*`, potem też
+   własna domena). Interfejsy: tylko dwie usługi z punktu 2.
+4. Google Maps Platform, Quotas, „Places API (New)”: ustaw dzienny limit zapytań o szczegóły miejsca (GetPlace) na **32**.
+   Miesięcznie darmowych jest 1000, więc przy tym limicie rachunek wynosi 0 zł. Po wyczerpaniu limitu goście widzą
+   do końca doby karty zapasowe. Podniesienie limitu kosztuje około 25 USD za każdy kolejny tysiąc wejść.
+5. W repozytorium na GitHubie: Settings, Secrets and variables, Actions, New repository secret.
+   Nazwa `GOOGLE_KLUCZ_OPINII`, wartość: klucz.
+6. Actions, „Publikacja strony”, Run workflow. Po minucie przy ocenie na stronie powinno być „(na żywo)”.
+
+Klucza nie ma w repozytorium, ale jest widoczny w kodzie opublikowanej strony. Tak działa ta usługa, dlatego ograniczenie
+do adresu strony z punktu 3 jest obowiązkowe.
+
+Zasady Google, których pilnuje kod (nie zmieniać): ocen i opinii nie wolno zapisywać, muszą mieć podpis „Google Maps”
+i nazwisko autora, nie wolno ich pokazywać na mapie ani obok niej.
+
+Podgląd bez klucza, na zmyślonych danych: `python -I -X utf8 tools/mock_api.py 8795`, potem http://localhost:8795/?opinie=przyklad
 
 ## 7. Ochrona przed botami (opcjonalnie)
 

@@ -43,9 +43,9 @@ Film: `site/media/rolka.mp4`. Lżejsza kopia `rolka-sd.mp4` służy tylko do wer
 
 ## Opinie
 
-Bez klucza Google strona pokazuje karty z tablicy `OPINIE` w `site/index.html`. Zasada: tylko prawdziwe opinie,
-z linkiem do oryginału. Pole `tekst` wypełnia się wyłącznie treścią, na której użycie autor albo właściciel
-wizytówki się zgodził. Z kluczem (`WDROZENIE.md`, punkt 6) opinie i ocena pobierają się same.
+Z kluczem Google (`WDROZENIE.md`, punkt 6) ocena, liczba opinii i opinie pobierają się same przy każdym wejściu.
+Bez klucza strona pokazuje karty z tablicy `OPINIE` w `site/index.html`, a ocenę i liczbę opinii z datą trzeba poprawiać
+ręcznie (szukaj `data-g="liczba"` i `stanOpinii`). Zasada: tylko prawdziwe opinie, z linkiem do Google, bez wklejania treści.
 
 ## Animacja „wymiana koła”
 

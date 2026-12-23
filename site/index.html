@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="KUL-SPAW · Wymiana opon Czatkowy koło Tczewa">
-<meta property="og:description" content="Dokładna wymiana opon z czyszczeniem felg i piast. Rezerwacja terminu online, ocena 5,0 w Google.">
+<meta property="og:description" content="Dokładna wymiana opon z czyszczeniem felg i piast. Rezerwacja terminu online, opinie klientów w Google.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TireShop","name":"KUL-SPAW Krzysztof Kulpa","telephone":"+48605238916","address":{"@type":"PostalAddress","streetAddress":"Czatkowy 37","postalCode":"83-110","addressLocality":"Tczew","addressCountry":"PL"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"15:00"}]}</script>
 <script>try { if (top !== self) top.location = self.location.href; } catch (e) {}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -313,11 +313,11 @@ section{padding:84px 0}
 .opinie .wstep{color:#c5ccd6;margin:0 0 22px;max-width:34em}
 .cytat{margin:0;padding:0 0 0 22px;border-left:4px solid var(--iskra)}
 .cytat p{font-family:var(--f-nagl);font-stretch:106%;font-weight:700;font-size:clamp(21px,2.4vw,28px);line-height:1.25;margin:0 0 8px;color:#fff}
-.cytat footer{font-size:14px;color:var(--szary-jasny)}
-.opinie-tor{display:flex;gap:16px;width:max-content;animation:tasma 46s linear infinite}
+.cytat footer{background:none;border:0;padding:0;font-size:14px;color:var(--szary-jasny)}
+.opinie-tor{display:flex;width:max-content;animation:tasma 46s linear infinite}
 .opinie-pas{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
 .opinie-pas:hover .opinie-tor,.opinie-pas:focus-within .opinie-tor{animation-play-state:paused}
-.opinie-pol{display:flex;gap:16px;padding-right:0}
+.opinie-pol{display:flex;gap:16px;padding-right:16px}
 .opinia{width:320px;flex:none;background:var(--asfalt-2);border:1px solid var(--linia);border-radius:18px;padding:20px 20px 18px;display:flex;flex-direction:column;gap:12px;transition:border-color .25s ease,transform .25s ease}
 .opinia:hover{border-color:var(--iskra);transform:translateY(-4px)}
 .opinia header{display:flex;align-items:center;gap:12px}
@@ -331,7 +331,12 @@ section{padding:84px 0}
 .tagi li{font-size:13.5px;background:rgba(255,255,255,.07);border-radius:999px;padding:5px 11px;color:#e8ecf1}
 .opinia a{margin-top:auto;font-size:14px;font-weight:700;color:var(--iskra);text-decoration:none}
 .opinia a:hover{text-decoration:underline}
-.opinie .zrodlo{font-size:13px;color:var(--szary-jasny);margin:22px 0 0;text-align:center}
+.opinia a.autor{display:block;margin:0;color:inherit;font-size:15.5px}
+.opinia .dol{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.opinia .dol a{margin:0;padding:11px 0}
+.opinia .dol .gm{font-size:13px;color:var(--szary-jasny)}
+.gm{font-weight:400;letter-spacing:normal;text-transform:none;white-space:nowrap}   /* podpis źródła: wygląd wymagany przez Google */
+.opinie .zrodlo{line-height:1.7;font-size:13px;color:var(--szary-jasny);margin:22px 0 0;text-align:center}
 
 /* dojazd */
 .dojazd .kontener{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
@@ -632,7 +637,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
         </div>
       </div>
       <div class="baner-odznaki">
-        <div class="baner-ocena wjedz" style="--d:.5s"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><span><b data-g="ocena">5,0</b> · <span data-g="liczba">37</span> opinii w Google</span></div>
+        <div class="baner-ocena wjedz" style="--d:.5s"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><span><b data-g="ocena">5,0</b> · <span data-g="liczba">38</span> opinii w <span class="gm" translate="no">Google Maps</span></span></div>
       </div>
       <div class="wskazniki" id="wskazniki">
         <button type="button" class="aktywny" aria-label="Pokaż zdjęcie 1"><i></i></button>
@@ -645,7 +650,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
     <div class="pod-banerem">
       <ul class="atuty">
         <li class="pokaz"><b><em>1–1,5</em> godziny</b><span>Tyle trwa dokładna wymiana kompletu: czyścimy piasty i felgi, a każde koło wyważamy od nowa.</span></li>
-        <li class="pokaz" style="--op:.08s"><b><em data-licz="5" data-po="1">5,0</em> w Google</b><span>Średnia z <span data-g="liczba">37</span> opinii klientów.</span></li>
+        <li class="pokaz" style="--op:.08s"><b><em data-licz="5" data-po="1" data-g="ocena">5,0</em> w Google</b><span>Średnia z <span data-g="liczba">38</span> opinii klientów w <span class="gm" translate="no">Google Maps</span>.</span></li>
         <li class="pokaz" style="--op:.16s"><b>Spawanie felg</b><span>Pęknięta felga aluminiowa? Naprawiamy na miejscu.</span></li>
         <li class="pokaz" style="--op:.24s"><b>Godziny otwarcia</b>
           <dl><dt>Pon–pt</dt><dd>9:00–17:00</dd><dt>Sobota</dt><dd>9:00–15:00</dd></dl></li>
@@ -729,7 +734,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
         <li class="pokaz" style="--op:.08s"><span class="nr">2</span><div><h3>Czyścimy piasty szczotką drucianą</h3><p>Zanim koło wróci na auto, czyścimy piastę szczotką drucianą na wkrętarce. Znikają rdza i brud, więc koło przylega równo, a przy następnej wymianie schodzi bez walki.</p></div></li>
         <li class="pokaz" style="--op:.16s"><span class="nr">3</span><div><h3>Czyścimy każdą felgę</h3><p>Zdejmujemy stare ciężarki i resztki kleju. Na czystej feldze opona i nowe ciężarki trzymają się pewnie.</p></div></li>
         <li class="pokaz" style="--op:.24s"><span class="nr">4</span><div><h3>Wyważamy każde koło od nowa</h3><p>Nie doklejamy ciężarków do starych. Koło trafia na wyważarkę czyste i dostaje dokładnie tyle ciężarków, ile potrzebuje.</p></div></li>
-        <li class="pokaz" style="--op:.32s"><span class="nr">5</span><div><h3>Zakładamy koła i dokręcamy śruby</h3><p>Koła wracają na czyste piasty, dokręcamy śruby, opuszczamy auto i możesz jechać.</p></div></li>
+        <li class="pokaz" style="--op:.32s"><span class="nr">5</span><div><h3>Zakładamy koła i dokręcamy śruby</h3><p>Koła wracają na czyste piasty, dokręcamy śruby, opuszczamy auto i możesz jechać. Śruby dokręcamy kluczem dynamometrycznym.</p></div></li>
       </ol>
     </div>
 
@@ -797,11 +802,11 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
   <div class="kontener">
     <div class="gora-opinii">
       <div class="ocena pokaz">
-        <div class="liczba" data-licz="5" data-po="1">5,0</div>
-        <div class="gwiazdki" aria-label="5 na 5 gwiazdek">
+        <div class="liczba" data-licz="5" data-po="1" data-g="ocena">5,0</div>
+        <div class="gwiazdki" role="img" aria-label="5 na 5 gwiazdek">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg>
         </div>
-        <p>Średnia z <b data-licz="37" data-g="liczba">37</b> opinii w Google<span id="stanOpinii"> (stan na 5 grudnia 2026)</span>.</p>
+        <p>Średnia z <b data-licz="38" data-g="liczba">38</b> opinii w <span class="gm" translate="no">Google Maps</span><span id="stanOpinii"> (stan na 23 grudnia 2026)</span>.</p>
         <a class="przycisk glowny" href="https://www.google.com/maps/place/?q=place_id:ChIJt3BMCiBn_UYR5IvWRSlMB_4" target="_blank" rel="noopener">Zobacz wszystkie w Google</a>
       </div>
       <div class="pokaz" style="--op:.12s">
@@ -816,7 +821,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
     </div>
   </div>
   <div class="opinie-pas pokaz"><div class="opinie-tor" id="opinieTor"></div></div>
-  <p class="zrodlo"><span class="tylko-mysz">Najedź na opinię, żeby zatrzymać przewijanie.</span><span class="tylko-dotyk">Przesuń palcem, żeby zobaczyć kolejne opinie.</span></p>
+  <p class="zrodlo"><span class="tylko-mysz">Najedź na opinię, żeby zatrzymać przewijanie.</span><span class="tylko-dotyk">Przesuń palcem, żeby zobaczyć kolejne opinie.</span><br>Ocena i opinie pochodzą z <span class="gm" translate="no">Google Maps</span>. Serwis ich nie weryfikuje.</p>
 </section>
 
 <section class="dojazd" id="dojazd">
@@ -877,6 +882,7 @@ const CFG = {
   // Opcjonalna ochrona formularza przed botami (Cloudflare Turnstile): klucz witryny. Pusty = wyłączona.
   turnstile: "",
   // Opinie pobierane na żywo z Google (Places API). Pusty klucz = karty zapisane niżej w OPINIE.
+  // Klucza nie wpisuje się tutaj: przy publikacji wstawia go tools/wstaw_klucz.mjs z sekretu GOOGLE_KLUCZ_OPINII (docs/WDROZENIE.md, punkt 6).
   google: { klucz: "", miejsce: "ChIJt3BMCiBn_UYR5IvWRSlMB_4" },
   // ile minut rezerwujemy w kalendarzu na jedną wizytę (pełna wymiana z czyszczeniem felg: 1 do 1,5 godziny)
   okno: { wymiana: 90, przekladka: 45, naprawa: 45, felga: 60, nw: 90 },
@@ -884,16 +890,15 @@ const CFG = {
 };
 
 /* ===== OPINIE Z GOOGLE =====
-   Karty pokazują, za co klient chwali serwis, i prowadzą do oryginału w Google.
-   Pole "tekst": tu można wkleić pełną treść opinii (za zgodą autora). Przy publikacji strony
-   opinie najlepiej pobierać na żywo z Google (Places API), wtedy same się aktualizują. */
+   Karty zapasowe: widać je, gdy nie ma klucza Google albo Google nie odpowiada (patrz blok 6b niżej).
+   Pokazują, za co klient chwali serwis, i prowadzą do opinii w Google. Treści opinii tu nie wklejamy. */
 const URL_OPINIE = "https://www.google.com/maps/place/?q=place_id:ChIJt3BMCiBn_UYR5IvWRSlMB_4";
 const OPINIE = [
-  { kto: "Jacek P.", tagi: ["profesjonalne podejście", "jakość usługi", "wraca na kolejne sezony"], tekst: "" },
-  { kto: "Kacper W.", tagi: ["przekładka opon", "niski profil 235/35 R19", "sprawnie"], tekst: "" },
-  { kto: "Karol S.", tagi: ["miły właściciel", "przyjęcie po godzinach w weekend"], tekst: "" },
-  { kto: "Klient z Google", tagi: ["punktualność", "czyste felgi", "fachowa wiedza"], tekst: "" },
-  { kto: "Klient z Google", tagi: ["spawanie felgi od ręki", "dbałość o szczegóły", "rzetelność"], tekst: "" }
+  { kto: "Jacek P.", tagi: ["profesjonalne podejście", "jakość usługi", "wraca na kolejne sezony"] },
+  { kto: "Kacper W.", tagi: ["przekładka opon", "niski profil 235/35 R19", "sprawnie"] },
+  { kto: "Karol S.", tagi: ["miły właściciel", "przyjęcie po godzinach w weekend"] },
+  { kto: "Klient z Google", tagi: ["punktualność", "czyste felgi", "fachowa wiedza"] },
+  { kto: "Klient z Google", tagi: ["spawanie felgi od ręki", "dbałość o szczegóły", "rzetelność"] }
 ];
 
 const OKNO_OPIS = { 90: "1,5 godziny", 60: "godzinę", 45: "45 minut" };
@@ -904,7 +909,7 @@ const ETY = {
   usl: { wymiana: "Wymiana opon z wyważeniem", przekladka: "Przekładka kół", naprawa: "Naprawa opony", felga: "Spawanie lub naprawa felgi", nw: "Usługa do ustalenia na miejscu" }
 };
 // "nw" = klient wybrał "Nie wiem". Nic go nie blokuje: szczegóły ustala serwis na miejscu.
-const S = { krok: 0, auto: null, rozm: null, felgi: null, usl: null, nisk: false, przech: false, dzien: null, godz: null, imie: "", tel: "", rej: "", email: "" };
+const S = { krok: 0, auto: null, rozm: null, felgi: null, usl: null, nisk: false, przech: false, dzien: null, godz: null, tel: "" };
 const KROKI = 6;
 const SPOKOJNIE = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = (id) => document.getElementById(id);
@@ -1043,33 +1048,30 @@ function widok() {
       if (API.komunikat) h = h.replace('<div class="dni"', `<p class="blad-termin" role="alert" style="margin:0 0 12px;padding:10px 12px;border-radius:10px;background:#fdecea;font-size:14.5px;font-weight:600">${API.komunikat}</p><div class="dni"`);
     }
   } else if (k === 5) {
-    h = `<p class="pytanie">Ostatni krok: numer telefonu</p><p class="podp">${S.godz === "tel" ? "Oddzwonimy i ustalimy termin." : "Na ten numer potwierdzimy wizytę."} Reszta pól jest dla chętnych.</p>
+    h = `<p class="pytanie">Ostatni krok: numer telefonu</p><p class="podp">Jeżeli zostawisz swój telefon, zadzwonimy i ${S.godz === "tel" ? "ustalimy" : "potwierdzimy"} termin.</p>
       <div class="pola">
         <div class="pole szer"><label for="fTel">Telefon</label><input id="fTel" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 100 200" value="${esc(S.tel)}"><span class="blad" id="bTel"></span></div>
-        <div class="pole"><label for="fImie">Imię (opcjonalnie)</label><input id="fImie" autocomplete="given-name" maxlength="40" value="${esc(S.imie)}"></div>
-        <div class="pole"><label for="fRej">Nr rejestracyjny (opcjonalnie)</label><input id="fRej" autocapitalize="characters" maxlength="10" value="${esc(S.rej)}"></div>
-        <div class="pole szer"><label for="fEmail">E-mail (opcjonalnie, wyślemy na niego potwierdzenie)</label><input id="fEmail" type="email" inputmode="email" autocomplete="email" maxlength="80" value="${esc(S.email)}"></div>
         <div class="pulapka" aria-hidden="true"><label>Strona www<input id="fStrona" tabindex="-1" autocomplete="off"></label></div>
       </div>
       <div id="kCaptcha"></div>
       <span class="blad" id="bWyslij" role="alert" style="font-size:13px;color:#c0392b"></span>
-      <p class="zgoda">Wysyłając zgłoszenie, prosisz o kontakt w sprawie tej wizyty. Administratorem danych jest KUL-SPAW Krzysztof Kulpa. Dane służą wyłącznie do umówienia i obsługi wizyty. Szczegóły: <a href="polityka-prywatnosci.html">polityka prywatności</a>.</p>`;
+      <p class="zgoda">Numeru użyje tylko KUL-SPAW Krzysztof Kulpa, żeby umówić tę wizytę. Szczegóły: <a href="polityka-prywatnosci.html">polityka prywatności</a>.<br>Wolisz nie zostawiać numeru? Zadzwoń: <a href="tel:+48605238916">${CFG.telefon}</a>.</p>`;
   } else {
     const tel = S.godz === "tel", d = new Date((S.dzien || dzienKlucz(new Date())) + "T12:00:00");
     const dod = [S.nisk && zNisk() ? "niski profil" : "", S.przech && zPrzech() ? "przechowanie" : ""].filter(Boolean).join(", ");
-    const kto = S.imie ? esc(S.imie) : "Klient";
+    const potwierdzenie = "Zadzwonimy pod " + esc(S.tel) + (tel ? " i ustalimy termin." : " i potwierdzimy termin: " + dzienOpis(d) + ", godz. " + S.godz + ".");
     h = `<div class="gotowe">
       <div class="znak"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
-      <h3>${tel ? "Dziękujemy" : "Do zobaczenia"}${S.imie ? ", " + esc(S.imie) : ""}!</h3>
-      <p>${tel ? "Oddzwonimy pod " + esc(S.tel) + " i ustalimy termin." : dzienOpis(d) + ", godz. " + S.godz + " (rezerwacja na " + OKNO_OPIS[oknoMin()] + ")."}</p>
+      <h3>Dziękujemy!</h3>
+      <p>${potwierdzenie}</p>
       <div class="sms"><small>Taką wiadomość dostaje serwis</small>
-        ${tel ? "Prośba o termin, oddzwonić." : "Nowa rezerwacja: " + d.toLocaleDateString("pl-PL", { weekday: "short", day: "numeric", month: "numeric" }) + ", " + S.godz + ", okno " + oknoMin() + " min."} ${kto}, tel. ${esc(S.tel)}${S.rej ? ", " + esc(S.rej.toUpperCase()) : ""}. ${ETY.auto[S.auto]}, ${opisKol()}. ${ETY.usl[S.usl]}${dod ? " + " + dod : ""}.</div>
+        ${tel ? "Prośba o termin, oddzwonić." : "Nowa rezerwacja: " + d.toLocaleDateString("pl-PL", { weekday: "short", day: "numeric", month: "numeric" }) + ", " + S.godz + ", okno " + oknoMin() + " min."} Tel. ${esc(S.tel)}. ${ETY.auto[S.auto]}, ${opisKol()}. ${ETY.usl[S.usl]}${dod ? " + " + dod : ""}.</div>
       <p class="demo">To prototyp: zgłoszenie nie zostało nigdzie wysłane. <a href="#" id="kOdNowa">Zacznij od nowa</a></p></div>`;
     if (NA_ZYWO()) h = `<div class="gotowe">
       <div class="znak"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
-      <h3>${tel ? "Dziękujemy" : "Do zobaczenia"}${S.imie ? ", " + esc(S.imie) : ""}!</h3>
-      <p>${tel ? "Oddzwonimy pod " + esc(S.tel) + " i ustalimy termin." : dzienOpis(d) + ", godz. " + S.godz + " (rezerwacja na " + OKNO_OPIS[oknoMin()] + ")."}</p>
-      <p class="demo" style="font-size:14px">Zgłoszenie dotarło do serwisu.${S.email ? " Potwierdzenie wysłaliśmy na " + esc(S.email) + "." : ""} Jeśli plany się zmienią, zadzwoń: <a href="tel:+48605238916">${CFG.telefon}</a>.</p>
+      <h3>Dziękujemy!</h3>
+      <p>${potwierdzenie}</p>
+      <p class="demo" style="font-size:14px">Zgłoszenie dotarło do serwisu. Jeśli plany się zmienią, zadzwoń: <a href="tel:+48605238916">${CFG.telefon}</a>.</p>
       <p class="demo"><a href="#" id="kOdNowa">Zarezerwuj kolejną wizytę</a></p></div>`;
   }
   // klawiatura i czytniki ekranu: po przerysowaniu fokus wraca na ten sam przycisk, a po zmianie kroku idzie na pytanie
@@ -1116,20 +1118,15 @@ $("kTresc").addEventListener("change", (e) => {
   if (e.target.id === "dPrzech") { S.przech = e.target.checked; widok(); }
 });
 $("kTresc").addEventListener("input", (e) => {
-  if (e.target.id === "fImie") S.imie = e.target.value.trim();
-  if (e.target.id === "fTel") { S.tel = e.target.value.trim(); $("bTel").textContent = ""; }
-  if (e.target.id === "fEmail" || e.target.id === "fTel") $("bWyslij").textContent = "";
-  if (e.target.id === "fRej") S.rej = e.target.value.trim();
-  if (e.target.id === "fEmail") S.email = e.target.value.trim();
+  if (e.target.id === "fTel") { S.tel = e.target.value.trim(); $("bTel").textContent = ""; $("bWyslij").textContent = ""; }
 });
 $("kWstecz").addEventListener("click", () => { if (S.krok > 0) { S.krok--; widok(); } });
 $("kDalej").addEventListener("click", async () => {
   if (API.wysylam) return;
   if (S.krok === 5) {
     const cyfry = S.tel.replace(/\D/g, "").replace(/^48(?=\d{9}$)/, "");
-    // jedyne pole obowiązkowe to telefon
+    // pytamy tylko o telefon: im mniej danych, tym mniej obowiązków z RODO
     if (cyfry.length !== 9) { $("bTel").textContent = "Podaj 9 cyfr numeru, żebyśmy mogli potwierdzić wizytę."; $("fTel").focus(); return; }
-    if (S.email && !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(S.email)) { $("bWyslij").textContent = "Sprawdź adres e-mail albo zostaw to pole puste."; $("fEmail").focus(); return; }
     S.tel = cyfry.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3");
     if (NA_ZYWO() && CFG.turnstile && !API.token) { $("bWyslij").textContent = "Jeszcze chwila: trwa sprawdzanie, czy nie jesteś robotem. Spróbuj za moment."; return; }
     if (NA_ZYWO()) {
@@ -1139,7 +1136,7 @@ $("kDalej").addEventListener("click", async () => {
       try {
         const odp = await fetch(CFG.api, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({
           usluga: S.usl, auto: S.auto, rozmiar: S.rozm, felgi: S.felgi, niskiProfil: S.nisk && zNisk(), przechowanie: S.przech && zPrzech(), token: API.token,
-          data: S.godz === "tel" ? "" : S.dzien, godzina: S.godz, telefon: cyfry, imie: S.imie, rejestracja: S.rej, email: S.email, strona: pulapka }) });
+          data: S.godz === "tel" ? "" : S.dzien, godzina: S.godz, telefon: cyfry, strona: pulapka }) });
         wynik = await odp.json();
       } catch (e) { wynik = { ok: false, blad: "siec" }; }
       API.wysylam = false;
@@ -1183,6 +1180,7 @@ function licz(el) {
   const fmt = (v) => v.toFixed(po).replace(".", ",");
   if (SPOKOJNIE) { el.textContent = fmt(cel); return; }
   (function klatka(t) {
+    if (!el.hasAttribute("data-licz")) return;   // w trakcie odliczania przyszła świeża liczba z Google
     const p = Math.min(1, (t - t0) / czas), e = 1 - Math.pow(1 - p, 3);
     el.textContent = fmt(cel * e);
     if (p < 1) requestAnimationFrame(klatka);
@@ -1270,46 +1268,83 @@ document.querySelectorAll(".pokaz, .etapy").forEach((el) => obserwator.observe(e
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") zamknij(); });
 })();
 
-// 6. Opinie: przesuwający się pas kart
-function rysujOpinie(lista) {
-  const gw = (n) => "★★★★★".slice(0, Math.max(1, Math.min(5, Math.round(n || 5))));
+// 6. Opinie: przesuwający się pas kart. naZywo = prawdziwe opinie prosto z Google, bez tego karty zapisane w OPINIE.
+function rysujOpinie(lista, naZywo) {
+  const gw = (n) => { const ile = Math.max(1, Math.min(5, Math.round(n))); return `<span class="gw" role="img" aria-label="${ile} na 5 gwiazdek">${"★".repeat(ile)}${"☆".repeat(5 - ile)}</span>`; };
   const adres = (u) => (/^https:\/\/(www\.|maps\.)?google\.(com|pl)\//.test(String(u || "")) ? u : URL_OPINIE);
-  const karta = (o) => `<article class="opinia"><header>${o.foto && /^https:\/\/lh3\.googleusercontent\.com\//.test(o.foto) ? `<img class="foto" src="${esc(o.foto)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="awatar" aria-hidden="true">${esc(String(o.kto || "K")[0])}</span>`}<div><b>${esc(o.kto || "Klient z Google")}</b><span class="gw" aria-label="${gw(o.gw).length} na 5 gwiazdek">${gw(o.gw)}</span>${o.kiedy ? `<span class="kiedy">${esc(o.kiedy)}</span>` : ""}</div><span class="zr">Google</span></header>
-    ${o.tekst ? `<p>${esc(o.tekst)}</p>` : `<span class="chw">Chwali za:</span>`}
-    ${o.tagi && o.tagi.length ? `<ul class="tagi">${o.tagi.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
-    <a href="${esc(adres(o.link))}" target="_blank" rel="noopener">${o.tekst && o.link ? "Czytaj w Google" : "Zobacz opinie w Google"}</a></article>`;
-  const pol = `<div class="opinie-pol" style="padding-right:16px">${lista.map(karta).join("")}</div>`;
-  $("opinieTor").innerHTML = pol + pol.replace('class="opinie-pol"', 'class="opinie-pol" aria-hidden="true" inert');
+  const znak = (o) => (o.foto && /^https:\/\/lh3\.googleusercontent\.com\//.test(o.foto) ? `<img class="foto" src="${esc(o.foto)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="awatar" aria-hidden="true">${esc(String(o.kto || "K")[0])}</span>`);
+  const kto = (o) => { const n = esc(o.kto || "Klient z Google"); return o.profil ? `<a class="autor" href="${esc(adres(o.profil))}" target="_blank" rel="noopener">${n}</a>` : `<b>${n}</b>`; };
+  const karta = (o) => (naZywo
+    ? `<article class="opinia"><header>${znak(o)}<div>${kto(o)}${o.gw ? gw(o.gw) : ""}${o.kiedy ? `<span class="kiedy">${esc(o.kiedy)}</span>` : ""}</div></header>
+    <p>${o.tekst ? esc(o.tekst) : "Ocena bez komentarza."}</p>
+    <div class="dol"><a href="${esc(adres(o.link))}" target="_blank" rel="noopener">Czytaj całość</a><span class="gm" translate="no">Google Maps</span></div></article>`
+    : `<article class="opinia"><header>${znak(o)}<div>${kto(o)}${gw(5)}</div><span class="zr">Google</span></header>
+    <span class="chw">Chwali za:</span>
+    <ul class="tagi">${o.tagi.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+    <a href="${URL_OPINIE}" target="_blank" rel="noopener">Zobacz opinie w Google</a></article>`);
+  const pol = `<div class="opinie-pol">${lista.map(karta).join("")}</div>`;
+  // pas składa się z dwóch jednakowych połówek; przy małej liczbie opinii połówka to kilka powtórzeń, żeby na szerokim ekranie nie było dziury
+  const razy = Math.max(1, Math.ceil(2600 / (lista.length * 336)));
+  const kopia = pol.replace('class="opinie-pol"', 'class="opinie-pol" aria-hidden="true"').replaceAll("<a ", '<a tabindex="-1" ');
+  const tor = $("opinieTor");
+  tor.innerHTML = pol + kopia.repeat(2 * razy - 1);
+  tor.style.animationDuration = Math.round(9.2 * lista.length * razy) + "s";
 }
-rysujOpinie(OPINIE);
+rysujOpinie(OPINIE, false);
 
-// 6b. Opinie na żywo z Google: strona pobiera je sama w przeglądarce klienta (Places API), bez niczyjego udziału.
-(async function opinieZGoogle() {
-  if (!CFG.google.klucz) return;
-  try {
-    let dane = null;
-    try { dane = JSON.parse(sessionStorage.getItem("kulspaw-opinie") || "null"); } catch (e) {}
-    if (!dane) {
-      await new Promise((gotowe, blad) => {
-        window.__mapyGotowe = gotowe;
-        const sk = document.createElement("script");
-        sk.src = "https://maps.googleapis.com/maps/api/js?key=" + encodeURIComponent(CFG.google.klucz) + "&v=weekly&language=pl&loading=async&callback=__mapyGotowe";
-        sk.async = true; sk.onerror = blad; document.head.appendChild(sk);
-      });
-      const { Place } = await google.maps.importLibrary("places");
-      const miejsce = new Place({ id: CFG.google.miejsce, requestedLanguage: "pl" });
-      await miejsce.fetchFields({ fields: ["rating", "userRatingCount", "reviews"] });
-      dane = { ocena: miejsce.rating, liczba: miejsce.userRatingCount, opinie: (miejsce.reviews || []).map((o) => ({
-        kto: o.authorAttribution && o.authorAttribution.displayName, link: o.authorAttribution && o.authorAttribution.uri, foto: o.authorAttribution && o.authorAttribution.photoURI,
-        gw: o.rating, kiedy: o.relativePublishTimeDescription, tekst: o.text })) };
-      try { sessionStorage.setItem("kulspaw-opinie", JSON.stringify(dane)); } catch (e) {}
+// 6b. Opinie na żywo z Google (Places API): pobiera je przeglądarka gościa przy każdym wejściu, więc są zawsze aktualne.
+//     Regulamin Google Maps zabrania zapisywania ocen i opinii, dlatego nie ma tu żadnej pamięci podręcznej (nie dodawać sessionStorage).
+//     Brak klucza, przekroczony limit albo błąd sieci = zostają karty zapisane w OPINIE.
+(function opinieZGoogle() {
+  if (!CFG.google.klucz || !/^https?:$/.test(location.protocol)) return;
+
+  async function pobierz() {
+    await new Promise((gotowe, blad) => {
+      window.__mapyGotowe = gotowe;
+      window.gm_authFailure = blad;            // zły klucz albo adres strony spoza listy dozwolonych
+      const sk = document.createElement("script");
+      sk.src = "https://maps.googleapis.com/maps/api/js?key=" + encodeURIComponent(CFG.google.klucz) + "&v=weekly&language=pl&loading=async&callback=__mapyGotowe";
+      sk.async = true; sk.onerror = blad; document.head.appendChild(sk);
+    });
+    const { Place } = await google.maps.importLibrary("places");
+    const miejsce = new Place({ id: CFG.google.miejsce, requestedLanguage: "pl" });
+    await miejsce.fetchFields({ fields: ["rating", "userRatingCount", "reviews"] });
+    pokaz(Number(miejsce.rating) || 0, Number(miejsce.userRatingCount) || 0, (miejsce.reviews || []).map((o) => {
+      const autor = o.authorAttribution || {};
+      return { kto: autor.displayName, profil: autor.uri, foto: autor.photoURI, link: o.googleMapsURI, gw: o.rating, kiedy: o.relativePublishTimeDescription, tekst: o.text };
+    }));
+  }
+
+  function pokaz(ocena, liczba, opinie) {
+    const wpisz = (g, tekst) => document.querySelectorAll(`[data-g="${g}"]`).forEach((el) => { el.removeAttribute("data-licz"); el.textContent = tekst; });
+    if (ocena && liczba) {
+      const napis = ocena.toFixed(1).replace(".", ",");
+      wpisz("ocena", napis); wpisz("liczba", String(liczba));
+      $("stanOpinii").textContent = " (na żywo)";
+      const gwiazdki = document.querySelector(".ocena .gwiazdki");
+      gwiazdki.setAttribute("aria-label", napis + " na 5 gwiazdek");
+      gwiazdki.querySelectorAll("svg").forEach((s, i) => { s.style.color = i < Math.round(ocena) ? "" : "#4a5361"; });
     }
-    const zTrescia = (dane.opinie || []).filter((o) => o.tekst);
-    if (zTrescia.length) { rysujOpinie(zTrescia); const w = $("opinieWstep"); if (w) w.textContent = "Każda karta poniżej to opinia konkretnego klienta, pobrana na żywo z Google, z linkiem do oryginału. Niczego nie dopisujemy."; }
-    if (dane.ocena) document.querySelectorAll('[data-g="ocena"], .ocena .liczba').forEach((el) => { el.textContent = Number(dane.ocena).toFixed(1).replace(".", ","); el.removeAttribute("data-licz"); });
-    if (dane.liczba) document.querySelectorAll('[data-g="liczba"]').forEach((el) => { el.textContent = dane.liczba; el.removeAttribute("data-licz"); });
-    const stan = $("stanOpinii"); if (stan && dane.liczba) stan.textContent = " (na żywo z Google)";
-  } catch (e) { /* zostają karty zapisane w pliku */ }
+    if (!opinie.length) return;
+    rysujOpinie(opinie, true);               // wszystkie, w kolejności od Google: niczego nie odsiewamy
+    $("opinieWstep").textContent = "Ocenę i opinie pobieramy prosto z Google przy każdym wejściu na stronę. Google wybiera, które pokazać. Niczego nie dopisujemy i niczego nie pomijamy.";
+    const cytat = document.querySelector(".opinie .cytat"), krotka = opinie.find((o) => o.gw === 5 && o.tekst && o.tekst.length <= 160);
+    if (!krotka) { cytat.hidden = true; return; }
+    cytat.querySelector("p").textContent = "„" + krotka.tekst.trim() + "”";
+    cytat.querySelector("footer").textContent = (krotka.kto || "Klient") + ", opinia z Google Maps";
+  }
+
+  // Google liczy każde pobranie do limitu, więc ruszamy dopiero przy pierwszym ruchu gościa albo po 4 sekundach patrzenia na stronę
+  const znaki = ["pointerdown", "pointermove", "touchstart", "scroll", "keydown"];
+  let ruszylo = false;
+  function start() {
+    if (ruszylo) return;
+    ruszylo = true;
+    znaki.forEach((z) => window.removeEventListener(z, start));
+    pobierz().catch(() => {});                 // zostają karty zapisane w pliku
+  }
+  znaki.forEach((z) => window.addEventListener(z, start, { passive: true }));
+  setTimeout(() => { if (!document.hidden) start(); }, 4000);
 })();
 
 // 6b. Mapa Google ładuje się dopiero po kliknięciu

@@ -27,6 +27,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Testy zaplecza rezerwacji
         run: node tests/test_zaplecza.mjs
+      - name: Klucz Google do opinii na żywo (gdy ustawiono sekret)
+        run: node tools/wstaw_klucz.mjs
+        env:
+          GOOGLE_KLUCZ_OPINII: ${{ secrets.GOOGLE_KLUCZ_OPINII }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -5,6 +5,11 @@ Potem otwórz http://localhost:8795/ i w konsoli przeglądarki wpisz:  CFG.api =
 (strona i zaplecze są wtedy pod jednym adresem, więc polityka CSP strony niczego nie blokuje).
 Niczego nie wysyła i nie zapisuje poza pamięcią procesu. Godzina 12:00 zawsze odpowiada "termin_zajety" (test ścieżki błędu).
 Podgląd przyjętych zgłoszeń: http://localhost:8795/api?action=podglad
+
+Opinie „na żywo” bez klucza Google (dane zmyślone i podpisane jako przykład, nigdy nie trafiają na stronę):
+  http://localhost:8795/?opinie=przyklad   pięć opinii, ocena 4,8 z 41
+  http://localhost:8795/?opinie=jedna      jedna opinia bez treści
+  http://localhost:8795/?opinie=blad       Google odmawia (np. wyczerpany limit): zostają karty zapasowe
 """
 import datetime
 import json
@@ -39,7 +44,29 @@ def terminy(usluga):
     return {"ok": True, "okno": okno, "dni": dni}
 
 
+MAPY = """
+const tryb = new URLSearchParams(location.search).get("opinie");
+const o = (n, gw, tekst) => ({ rating: gw, text: tekst, relativePublishTimeDescription: n + " tyg. temu", googleMapsURI: "https://www.google.com/maps/reviews/przyklad" + n,
+  authorAttribution: { displayName: "Przykład " + n, uri: "https://www.google.com/maps/contrib/" + n, photoURI: null } });
+const lista = [o(1, 5, "PRZYKŁAD. " + "Dłuższa treść opinii, żeby sprawdzić ucinanie po sześciu wierszach. ".repeat(6)), o(2, 5, "PRZYKŁAD. Krótka opinia."),
+  o(3, 4, "PRZYKŁAD. Cztery gwiazdki."), o(4, 5, null), o(5, 2, 'PRZYKŁAD <b>znaczniki</b> & "cudzysłowy". Dwie gwiazdki.')];
+window.google = { maps: { importLibrary: async () => ({ Place: class {
+  async fetchFields(p) { window.__zapytania = (window.__zapytania || 0) + 1; window.__pola = p.fields; if (tryb === "blad") throw new Error("RESOURCE_EXHAUSTED");
+    this.rating = tryb === "jedna" ? 5 : 4.8; this.userRatingCount = 41; this.reviews = tryb === "jedna" ? [lista[3]] : lista; } } }) } };
+window.__mapyGotowe();
+"""
+
+
 class Atrapa(BaseHTTPRequestHandler):
+    def _tekst(self, tekst, typ):
+        dane = tekst.encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", typ + "; charset=utf-8")
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", str(len(dane)))
+        self.end_headers()
+        self.wfile.write(dane)
+
     def _json(self, obiekt, kod=200):
         dane = json.dumps(obiekt, ensure_ascii=False).encode("utf-8")
         self.send_response(kod)
@@ -65,6 +92,14 @@ class Atrapa(BaseHTTPRequestHandler):
     def do_GET(self):
         adres = urlparse(self.path)
         q = parse_qs(adres.query)
+        if adres.path == "/mapy-atrapa.js":
+            return self._tekst(MAPY, "text/javascript")
+        if adres.path == "/" and "opinie" in q:
+            html = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
+            for stare, nowe in (('google: { klucz: ""', 'google: { klucz: "TEST"'), ("https://maps.googleapis.com/maps/api/js?key=", "/mapy-atrapa.js?key=")):
+                assert html.count(stare) == 1, stare
+                html = html.replace(stare, nowe)
+            return self._tekst(html, "text/html")
         if adres.path.rstrip("/") != "/api" and "action" not in q:
             return self._plik(adres.path)
         if q.get("action") == ["slots"]:

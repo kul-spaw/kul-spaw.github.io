@@ -8,6 +8,10 @@ Jedyny element, który przyjmuje dane, to zaplecze rezerwacji (Google Apps Scrip
 Dane klienta trafiają w trzy miejsca na koncie Google serwisu: wydarzenie w kalendarzu, e-mail z powiadomieniem
 i (opcjonalnie) wiersz w arkuszu. Po 90 dniach wydarzenia i wiersze usuwa automat.
 
+Formularz pyta tylko o numer telefonu. Numer nadal jest daną osobową i RODO go obejmuje (żaden napis na stronie tego nie
+zmieni), ale obowiązki są dzięki temu najmniejsze: bez zgód i okienek do zaznaczania, wystarcza jedno zdanie z nazwą firmy
+i celem oraz link do polityki prywatności. Podstawa: art. 6 ust. 1 lit. b RODO (umówienie wizyty na prośbę klienta).
+
 ## Zabezpieczenia zaplecza
 
 | Zagrożenie | Co robi kod |
@@ -54,6 +58,7 @@ nagłówkami (Cloudflare Pages, Netlify) warto dodać `Content-Security-Policy: 
 - [ ] W polityce są prawdziwe dane administratora i sposób kontaktu.
 - [ ] Włączone usługi zgadzają się z listą odbiorców w polityce (SMS, CAPTCHA, opinie na żywo).
 - [ ] Funkcja `wlaczPorzadki` została uruchomiona (automatyczne usuwanie po 90 dniach).
+- [ ] Ustalone, kto kasuje e-maile z powiadomieniami (zawierają numer telefonu, automat ich nie usuwa).
 - [ ] Kalendarz z rezerwacjami nie jest udostępniony publicznie.
 - [ ] Do konta Google serwisu włączona jest weryfikacja dwuetapowa.
 - [ ] Wiadomo, kto odpowiada klientowi, który poprosi o usunięcie danych (wystarczy usunąć wydarzenie i wiersz arkusza).

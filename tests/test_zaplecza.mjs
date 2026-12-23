@@ -41,6 +41,8 @@ const dzien = new Date(); dzien.setDate(dzien.getDate() + 2); while (dzien.getDa
 const DATA = fmt(dzien, "yyyy-MM-dd");
 const dobre = (zmiany = {}) => ({ usluga: "wymiana", auto: "osobowe", rozmiar: "s17", felgi: "alu", niskiProfil: false, przechowanie: false, data: DATA, godzina: "10:30", telefon: "600100200", imie: "Anna", rejestracja: "GTC 12345", email: "", strona: "", ...zmiany });
 
+const samTelefon = () => { const d = dobre(); delete d.imie; delete d.rejestracja; delete d.email; return d; };   // tyle wysyła formularz
+
 let bledy = 0;
 const sprawdz = (nazwa, warunek, szczegoly = "") => { if (!warunek) bledy++; console.log((warunek ? "OK   " : "BŁĄD ") + nazwa + (warunek ? "" : "  -> " + szczegoly)); };
 
@@ -50,6 +52,9 @@ const sprawdz = (nazwa, warunek, szczegoly = "") => { if (!warunek) bledy++; con
   sprawdz("ten sam termin drugi raz: termin_zajety", s.post(dobre({ telefon: "600100201" })).blad === "termin_zajety");
   const sloty = s.get({ action: "slots", usluga: "wymiana" }), dz = sloty.dni.find((d) => d.data === DATA);
   sprawdz("lista terminów pokazuje ten termin jako zajęty i nie zdradza danych", dz && dz.terminy.find((t) => t.t === "10:30").wolny === false && !/Anna|600/.test(JSON.stringify(sloty)));
+}
+{ const s = swiat(); const w = s.post(samTelefon());
+  sprawdz("zgłoszenie z samym telefonem (tak wysyła strona): wydarzenie i jeden mail do serwisu", w.ok && s.wydarzenia.length === 1 && s.maile.length === 1 && !/undefined|null/.test(JSON.stringify([s.wydarzenia, s.maile])), JSON.stringify(w));
 }
 { const s = swiat();
   sprawdz("32 grudnia i godzina 09:90 odrzucone", s.post(dobre({ data: "2026-12-32", godzina: "09:90" })).blad === "zly_termin");
