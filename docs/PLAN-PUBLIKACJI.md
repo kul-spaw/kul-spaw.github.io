@@ -28,7 +28,7 @@ Pod docelowy adres trafi po jego uwagach i po wykonaniu kroków z tej listy.
 | 9 | Wdrożenie zaplecza na koncie Google serwisu, próbne powiadomienia | właściciel z pomocą opiekuna strony | do zrobienia |
 | 10 | Wpisanie adresu zaplecza do strony (`CFG.api`); napisy „wersja robocza” znikają wtedy same | opiekun strony | do zrobienia |
 | 11 | Decyzje opcjonalne: SMS (SMSAPI), WhatsApp (CallMeBot), CAPTCHA | właściciel | do decyzji |
-| 11a | Opinie na żywo: kod gotowy, potrzebny klucz Google założony na firmę serwisu (`WDROZENIE.md`, punkt 6) | właściciel z pomocą opiekuna strony | do zrobienia |
+| 11a | Pełne treści opinii na żywo (opcjonalnie): kod gotowy, potrzebny klucz Google założony na firmę serwisu (`WDROZENIE.md`, punkt 6). Ocena i liczba opinii są na żywo bez klucza | właściciel z pomocą opiekuna strony | do zrobienia |
 | 12 | Przegląd polityki prywatności (tekst jest projektem) | właściciel, najlepiej z prawnikiem lub księgową | do zrobienia |
 | 13 | Próba generalna: rezerwacja z telefonu, sprawdzenie kalendarza i powiadomień | opiekun strony i właściciel | do zrobienia |
 | 14 | Start: usunięcie znacznika `noindex`, link do strony w wizytówce Google i na Facebooku serwisu | opiekun strony i właściciel | po próbie generalnej |

@@ -301,9 +301,14 @@ section{padding:84px 0}
 
 /* opinie */
 .opinie{background:var(--asfalt);color:#fff;overflow:hidden}
-.opinie .gora-opinii{display:grid;grid-template-columns:.75fr 1.25fr;gap:48px;align-items:center;margin-bottom:44px}
-.ocena{background:var(--asfalt-2);border:1px solid var(--linia);border-radius:22px;padding:34px 32px}
+.opinie .gora-opinii{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center;margin-bottom:44px}
+.ocena{background:var(--asfalt-2);border:1px solid var(--linia);border-radius:22px;padding:28px 26px}
 .ocena .liczba{font-family:var(--f-nagl);font-stretch:118%;font-weight:900;font-size:86px;line-height:.9}
+.ocena .ocena-tytul{font-weight:700;color:#fff;font-size:17px;margin:0 0 14px}
+.ocena .ocena-tytul .gm{font-size:16px}
+.wizytowka{position:relative;height:300px;margin:0 0 14px;border-radius:14px;overflow:hidden;background:#dfe5e1;color:#3a4350}
+.wizytowka>span{position:absolute;inset:0;display:grid;place-content:center;font-size:14px}
+.wizytowka iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0}
 .gwiazdki{display:flex;gap:4px;color:var(--iskra);margin:14px 0 10px}
 .gwiazdki svg{width:22px;height:22px;opacity:0;transform:scale(.3) rotate(-40deg);transition:opacity .4s ease,transform .5s var(--luk)}
 .widac .gwiazdki svg{opacity:1;transform:none}
@@ -637,7 +642,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
         </div>
       </div>
       <div class="baner-odznaki">
-        <div class="baner-ocena wjedz" style="--d:.5s"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><span><b data-g="ocena">5,0</b> · <span data-g="liczba">38</span> opinii w <span class="gm" translate="no">Google Maps</span></span></div>
+        <div class="baner-ocena wjedz" style="--d:.5s"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><span><b data-g="ocena">5,0</b> w <span class="gm" translate="no">Google Maps</span><span data-z-liczba hidden> · <span data-g="liczba"></span> opinii</span></span></div>
       </div>
       <div class="wskazniki" id="wskazniki">
         <button type="button" class="aktywny" aria-label="Pokaż zdjęcie 1"><i></i></button>
@@ -650,7 +655,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
     <div class="pod-banerem">
       <ul class="atuty">
         <li class="pokaz"><b><em>1–1,5</em> godziny</b><span>Tyle trwa dokładna wymiana kompletu: czyścimy piasty i felgi, a każde koło wyważamy od nowa.</span></li>
-        <li class="pokaz" style="--op:.08s"><b><em data-licz="5" data-po="1" data-g="ocena">5,0</em> w Google</b><span>Średnia z <span data-g="liczba">38</span> opinii klientów w <span class="gm" translate="no">Google Maps</span>.</span></li>
+        <li class="pokaz" style="--op:.08s"><b><em data-licz="5" data-po="1" data-g="ocena">5,0</em> w Google</b><span>Średnia ocena klientów w <span class="gm" translate="no">Google Maps</span><span data-z-liczba hidden> z <span data-g="liczba"></span> opinii</span>. <a href="#opinie">Sprawdź</a></span></li>
         <li class="pokaz" style="--op:.16s"><b>Spawanie felg</b><span>Pęknięta felga aluminiowa? Naprawiamy na miejscu.</span></li>
         <li class="pokaz" style="--op:.24s"><b>Godziny otwarcia</b>
           <dl><dt>Pon–pt</dt><dd>9:00–17:00</dd><dt>Sobota</dt><dd>9:00–15:00</dd></dl></li>
@@ -802,17 +807,26 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
   <div class="kontener">
     <div class="gora-opinii">
       <div class="ocena pokaz">
-        <div class="liczba" data-licz="5" data-po="1" data-g="ocena">5,0</div>
-        <div class="gwiazdki" role="img" aria-label="5 na 5 gwiazdek">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg>
+        <!-- Wizytówka prosto z Google: ocena i liczba opinii zawsze aktualne, bez klucza i bez wpisywania ręcznie (blok 6b) -->
+        <div id="ocenaKarta">
+          <p class="ocena-tytul">Nasza ocena w <span class="gm" translate="no">Google Maps</span></p>
+          <div class="wizytowka" id="wizytowka"><span>Wczytuję ocenę z Google…</span></div>
+          <p>Ocenę i liczbę opinii podaje tu sam Google. Są zawsze aktualne.</p>
         </div>
-        <p>Średnia z <b data-licz="38" data-g="liczba">38</b> opinii w <span class="gm" translate="no">Google Maps</span><span id="stanOpinii"> (stan na 23 grudnia 2026)</span>.</p>
+        <!-- To samo w wyglądzie strony: pokazuje się, gdy jest klucz Google i dane przyszły (blok 6b) -->
+        <div id="ocenaLiczba" hidden>
+          <div class="liczba" data-g="ocena"></div>
+          <div class="gwiazdki" role="img">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg>
+          </div>
+          <p>Średnia z <b data-g="liczba"></b> opinii w <span class="gm" translate="no">Google Maps</span>, pobrana przed chwilą.</p>
+        </div>
         <a class="przycisk glowny" href="https://www.google.com/maps/place/?q=place_id:ChIJt3BMCiBn_UYR5IvWRSlMB_4" target="_blank" rel="noopener">Zobacz wszystkie w Google</a>
       </div>
       <div class="pokaz" style="--op:.12s">
         <span class="nadtytul">Opinie z Google</span>
-        <h2>Prawdziwe opinie klientów</h2>
-        <p class="wstep" id="opinieWstep">Na kartach poniżej zebraliśmy to, za co klienci chwalą nas w opiniach najczęściej. Pełne opinie przeczytasz w Google: link jest na każdej karcie. Niczego nie dopisujemy.</p>
+        <h2>Co klienci piszą o nas w Google</h2>
+        <p class="wstep" id="opinieWstep">Na kartach poniżej streszczamy opinie z Google: kto napisał i za co chwali. Pełną treść każdej z nich przeczytasz w Google, link jest na karcie.</p>
         <blockquote class="cytat">
           <p>„Bardzo miły właściciel, serwis również tip top.”</p>
           <footer>Karol S., opinia z Google</footer>
@@ -881,7 +895,7 @@ const CFG = {
   api: "",
   // Opcjonalna ochrona formularza przed botami (Cloudflare Turnstile): klucz witryny. Pusty = wyłączona.
   turnstile: "",
-  // Opinie pobierane na żywo z Google (Places API). Pusty klucz = karty zapisane niżej w OPINIE.
+  // Opinie pobierane na żywo z Google (Places API). Pusty klucz = wizytówka Google z bieżącą oceną i karty zapisane niżej w OPINIE.
   // Klucza nie wpisuje się tutaj: przy publikacji wstawia go tools/wstaw_klucz.mjs z sekretu GOOGLE_KLUCZ_OPINII (docs/WDROZENIE.md, punkt 6).
   google: { klucz: "", miejsce: "ChIJt3BMCiBn_UYR5IvWRSlMB_4" },
   // ile minut rezerwujemy w kalendarzu na jedną wizytę (pełna wymiana z czyszczeniem felg: 1 do 1,5 godziny)
@@ -890,15 +904,15 @@ const CFG = {
 };
 
 /* ===== OPINIE Z GOOGLE =====
-   Karty zapasowe: widać je, gdy nie ma klucza Google albo Google nie odpowiada (patrz blok 6b niżej).
-   Pokazują, za co klient chwali serwis, i prowadzą do opinii w Google. Treści opinii tu nie wklejamy. */
+   Karty widoczne, gdy nie ma klucza Google albo Google nie odpowiada (patrz blok 6b niżej). Każda streszcza jedną
+   prawdziwą opinię (sprawdzone w Google 23.12.2026): autor i za co chwali. Treści opinii tu nie wklejamy, liczb nie wpisujemy. */
 const URL_OPINIE = "https://www.google.com/maps/place/?q=place_id:ChIJt3BMCiBn_UYR5IvWRSlMB_4";
 const OPINIE = [
   { kto: "Jacek P.", tagi: ["profesjonalne podejście", "jakość usługi", "wraca na kolejne sezony"] },
   { kto: "Kacper W.", tagi: ["przekładka opon", "niski profil 235/35 R19", "sprawnie"] },
   { kto: "Karol S.", tagi: ["miły właściciel", "przyjęcie po godzinach w weekend"] },
-  { kto: "Klient z Google", tagi: ["punktualność", "czyste felgi", "fachowa wiedza"] },
-  { kto: "Klient z Google", tagi: ["spawanie felgi od ręki", "dbałość o szczegóły", "rzetelność"] }
+  { kto: "Patrycja G.", tagi: ["punktualność", "czyste felgi", "fachowa wiedza"] },
+  { kto: "Marcin S.", tagi: ["spawanie felgi od ręki", "dbałość o szczegóły", "rzetelność"] }
 ];
 
 const OKNO_OPIS = { 90: "1,5 godziny", 60: "godzinę", 45: "45 minut" };
@@ -1294,9 +1308,27 @@ rysujOpinie(OPINIE, false);
 
 // 6b. Opinie na żywo z Google (Places API): pobiera je przeglądarka gościa przy każdym wejściu, więc są zawsze aktualne.
 //     Regulamin Google Maps zabrania zapisywania ocen i opinii, dlatego nie ma tu żadnej pamięci podręcznej (nie dodawać sessionStorage).
-//     Brak klucza, przekroczony limit albo błąd sieci = zostają karty zapisane w OPINIE.
+//     Brak klucza, przekroczony limit albo błąd = wizytówka Google (ramka z bieżącą oceną i liczbą opinii) i karty zapisane w OPINIE.
 (function opinieZGoogle() {
-  if (!CFG.google.klucz || !/^https?:$/.test(location.protocol)) return;
+  if (!CFG.google.klucz || !/^https?:$/.test(location.protocol)) return wizytowka();
+
+  function wizytowka() {
+    const r = $("wizytowka");
+    if (!r) return;
+    new IntersectionObserver((wpisy, io) => {
+      if (!wpisy.some((w) => w.isIntersecting)) return;
+      io.disconnect();
+      const f = document.createElement("iframe");
+      f.title = "Wizytówka serwisu w Google Maps: aktualna ocena i liczba opinii"; f.referrerPolicy = "no-referrer";
+      f.src = "https://www.google.com/maps?q=Wymiana%20Opon%20KUL-SPAW%20Krzysztof%20Kulpa%2C%20Czatkowy%2037&z=13&hl=pl&output=embed";
+      r.append(f);
+      // Google pokazuje ocenę dopiero w ramce szerokiej na 420 px, więc na wąskim ekranie ramka jest większa i pomniejszona
+      new ResizeObserver(() => {
+        const skala = Math.min(1, r.clientWidth / 420);
+        Object.assign(f.style, { width: r.clientWidth / skala + "px", height: r.clientHeight / skala + "px", transform: `scale(${skala})` });
+      }).observe(r);
+    }, { rootMargin: "500px" }).observe(r);
+  }
 
   async function pobierz() {
     await new Promise((gotowe, blad) => {
@@ -1316,15 +1348,16 @@ rysujOpinie(OPINIE, false);
   }
 
   function pokaz(ocena, liczba, opinie) {
+    if (!ocena || !liczba) throw new Error("brak oceny");
+    const napis = ocena.toFixed(1).replace(".", ",");
     const wpisz = (g, tekst) => document.querySelectorAll(`[data-g="${g}"]`).forEach((el) => { el.removeAttribute("data-licz"); el.textContent = tekst; });
-    if (ocena && liczba) {
-      const napis = ocena.toFixed(1).replace(".", ",");
-      wpisz("ocena", napis); wpisz("liczba", String(liczba));
-      $("stanOpinii").textContent = " (na żywo)";
-      const gwiazdki = document.querySelector(".ocena .gwiazdki");
-      gwiazdki.setAttribute("aria-label", napis + " na 5 gwiazdek");
-      gwiazdki.querySelectorAll("svg").forEach((s, i) => { s.style.color = i < Math.round(ocena) ? "" : "#4a5361"; });
-    }
+    wpisz("ocena", napis); wpisz("liczba", String(liczba));
+    document.querySelectorAll("[data-z-liczba]").forEach((el) => { el.hidden = false; });
+    const gwiazdki = document.querySelector("#ocenaLiczba .gwiazdki");
+    gwiazdki.setAttribute("aria-label", napis + " na 5 gwiazdek");
+    gwiazdki.querySelectorAll("svg").forEach((s, i) => { s.style.color = i < Math.round(ocena) ? "" : "#4a5361"; });
+    $("ocenaKarta").remove();                // danych z Places API nie wolno pokazywać obok mapy
+    $("ocenaLiczba").hidden = false;
     if (!opinie.length) return;
     rysujOpinie(opinie, true);               // wszystkie, w kolejności od Google: niczego nie odsiewamy
     $("opinieWstep").textContent = "Ocenę i opinie pobieramy prosto z Google przy każdym wejściu na stronę. Google wybiera, które pokazać. Niczego nie dopisujemy i niczego nie pomijamy.";
@@ -1341,7 +1374,7 @@ rysujOpinie(OPINIE, false);
     if (ruszylo) return;
     ruszylo = true;
     znaki.forEach((z) => window.removeEventListener(z, start));
-    pobierz().catch(() => {});                 // zostają karty zapisane w pliku
+    pobierz().catch(wizytowka);
   }
   znaki.forEach((z) => window.addEventListener(z, start, { passive: true }));
   setTimeout(() => { if (!document.hidden) start(); }, 4000);

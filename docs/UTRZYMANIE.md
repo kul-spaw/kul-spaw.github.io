@@ -44,8 +44,9 @@ Film: `site/media/rolka.mp4`. Lżejsza kopia `rolka-sd.mp4` służy tylko do wer
 ## Opinie
 
 Z kluczem Google (`WDROZENIE.md`, punkt 6) ocena, liczba opinii i opinie pobierają się same przy każdym wejściu.
-Bez klucza strona pokazuje karty z tablicy `OPINIE` w `site/index.html`, a ocenę i liczbę opinii z datą trzeba poprawiać
-ręcznie (szukaj `data-g="liczba"` i `stanOpinii`). Zasada: tylko prawdziwe opinie, z linkiem do Google, bez wklejania treści.
+Bez klucza ocenę i liczbę opinii pokazuje wizytówka osadzona prosto z Google, więc też są zawsze aktualne. Obok są karty
+z tablicy `OPINIE` w `site/index.html`: streszczenia prawdziwych opinii z imieniem autora. Liczby opinii nigdzie nie wpisujemy
+ręcznie. Jedyna ręczna wartość to „5,0” na górze strony (szukaj `data-g="ocena"`): popraw ją, gdy zmieni się ocena w Google.
 
 ## Animacja „wymiana koła”
 

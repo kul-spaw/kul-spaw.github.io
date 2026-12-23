@@ -93,7 +93,8 @@ termin i rodzaj usługi, bez danych klienta. Szczegóły zawsze są w e-mailu i 
 ## 6. Opinie na żywo z Google (opcjonalnie)
 
 Z kluczem strona przy każdym wejściu sama pobiera z Google ocenę, liczbę opinii i do pięciu opinii (wybiera je Google).
-Bez klucza, po wyczerpaniu limitu albo przy awarii Google pokazuje karty zapisane w pliku.
+Bez klucza, po wyczerpaniu limitu albo przy błędzie pokazuje wizytówkę osadzoną prosto z Google (bieżąca ocena i liczba
+opinii, bez opłat) oraz karty ze streszczeniami opinii. Klucz jest więc ulepszeniem, a nie warunkiem startu.
 
 Robi to właściciel serwisu, na koncie Google serwisu, około 15 minut:
 
@@ -104,10 +105,11 @@ Robi to właściciel serwisu, na koncie Google serwisu, około 15 minut:
    własna domena). Interfejsy: tylko dwie usługi z punktu 2.
 4. Google Maps Platform, Quotas, „Places API (New)”: ustaw dzienny limit zapytań o szczegóły miejsca (GetPlace) na **32**.
    Miesięcznie darmowych jest 1000, więc przy tym limicie rachunek wynosi 0 zł. Po wyczerpaniu limitu goście widzą
-   do końca doby karty zapasowe. Podniesienie limitu kosztuje około 25 USD za każdy kolejny tysiąc wejść.
+   do końca doby wizytówkę Google i karty. Podniesienie limitu kosztuje około 25 USD za każdy kolejny tysiąc wejść.
 5. W repozytorium na GitHubie: Settings, Secrets and variables, Actions, New repository secret.
    Nazwa `GOOGLE_KLUCZ_OPINII`, wartość: klucz.
-6. Actions, „Publikacja strony”, Run workflow. Po minucie przy ocenie na stronie powinno być „(na żywo)”.
+6. Actions, „Publikacja strony”, Run workflow. Po minucie w sekcji opinii zamiast wizytówki Google
+   powinna być duża ocena i pełne treści opinii.
 
 Klucza nie ma w repozytorium, ale jest widoczny w kodzie opublikowanej strony. Tak działa ta usługa, dlatego ograniczenie
 do adresu strony z punktu 3 jest obowiązkowe.

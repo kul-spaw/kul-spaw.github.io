@@ -99,6 +99,7 @@ class Atrapa(BaseHTTPRequestHandler):
             for stare, nowe in (('google: { klucz: ""', 'google: { klucz: "TEST"'), ("https://maps.googleapis.com/maps/api/js?key=", "/mapy-atrapa.js?key=")):
                 assert html.count(stare) == 1, stare
                 html = html.replace(stare, nowe)
+            html = re.sub(r"(<body[^>]*>)", r'\1<div style="position:fixed;z-index:999;left:0;right:0;bottom:0;background:#c0392b;color:#fff;font:700 16px sans-serif;padding:10px;text-align:center">PODGLĄD TESTOWY: ocena i opinie są zmyślone</div>', html, count=1)
             return self._tekst(html, "text/html")
         if adres.path.rstrip("/") != "/api" and "action" not in q:
             return self._plik(adres.path)
