@@ -1,6 +1,7 @@
 # Plan publikacji
 
-Stan na 9.12.2026: **wersja zero**. Strona jest gotowa do pokazania właścicielowi serwisu pod adresem testowym.
+Stan na 28.12.2026: **wersja zero** działa pod adresem testowym https://kul-spaw.github.io/ i jest gotowa do pokazania
+właścicielowi serwisu.
 Pod docelowy adres trafi po jego uwagach i po wykonaniu kroków z tej listy.
 
 ## Założenia
@@ -20,7 +21,7 @@ Pod docelowy adres trafi po jego uwagach i po wykonaniu kroków z tej listy.
 | 1 | Strona, formularz rezerwacji, animacja | wykonawca | zrobione |
 | 2 | Zaplecze rezerwacji (kalendarz, e-mail, SMS, WhatsApp) | wykonawca | kod gotowy i przetestowany na atrapach; czeka na wdrożenie na koncie Google serwisu |
 | 3 | Testy: użyteczność, dostępność, bezpieczeństwo, szybkość | wykonawca | zrobione, wyniki w `WYNIKI-TESTOW.md` |
-| 4 | Osobne konto GitHub, repozytorium i adres testowy (GitHub Pages, ukryty przed wyszukiwarkami) | wykonawca | w toku |
+| 4 | Osobne konto GitHub, repozytorium i adres testowy (GitHub Pages, ukryty przed wyszukiwarkami): https://kul-spaw.github.io/ | wykonawca | zrobione 28.12.2026 |
 | 5 | Pokazanie strony właścicielowi pod adresem testowym i zebranie uwag | wykonawca | do zrobienia |
 | 6 | Potwierdzenie treści: lista usług, przechowalnia opon, hasło „bez kolejki”, godziny | właściciel | do zrobienia |
 | 7 | Zgoda na zdjęcia, film i logo (pochodzą z wizytówki Google i Facebooka serwisu) | właściciel | do zrobienia |
