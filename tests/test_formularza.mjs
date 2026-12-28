@@ -40,6 +40,8 @@ sprawdz("film na stronie jest w H.264 z dźwiękiem AAC i nagłówkiem na począ
   const d = readFileSync(new URL("../site/" + f, import.meta.url));
   return d.includes("avcC") && d.includes("mp4a") && !d.includes("vpcC") && d.indexOf("moov") < d.indexOf("mdat");
 }), filmy.join());
+const obrazy = [...html.matchAll(/(?:data-)?src="(img\/[^"]+)"/g)].map((m) => m[1]), braki = obrazy.filter((f) => { try { return !readFileSync(new URL("../site/" + f, import.meta.url)).length; } catch { return true; } });
+sprawdz(`wszystkie ${obrazy.length} zdjęć ze strony istnieje`, obrazy.length > 10 && !braki.length, braki.join());
 const widoczne = html.replace(/<(script|style)[\s\S]*?<\/\1>|<!--[\s\S]*?-->/g, " ").replace(/<[^>]+>/g, " ");
 sprawdz("na stronie nie ma słowa „rezerwacja”: klient tylko wskazuje dogodny termin", !/rezerw/i.test(widoczne), (widoczne.match(/.{30}rezerw.{30}/i) || [""])[0]);
 console.log(bledy ? `\nBłędy: ${bledy}` : "\nWszystkie testy przeszły.");

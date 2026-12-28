@@ -39,8 +39,11 @@ ten czas jako wolny (najpóźniej po minucie).
 ## Zdjęcia
 
 Pliki są w `site/img/`. Podmiana: nowy plik o tej samej nazwie i podobnych proporcjach. Zdjęcia banera to
-`slajd1.jpg`, `slajd2.jpg`, `slajd3.jpg` (szerokość 1600 px wystarcza). Punkt ostrości każdego slajdu ustawia
+`slajd1.jpg`, `slajd2.jpg`, `pickup.jpg` (szerokość 1600 px wystarcza). Punkt ostrości każdego slajdu ustawia
 `--poz` przy znaczniku `img` (np. `62% 22%`: od lewej, od góry).
+
+Galeria „Tak wygląda nasza praca”: nowe zdjęcia bierzemy z profilu serwisu w Google i tylko te, które wstawił serwis.
+Zdjęć klientów nie używamy bez ich zgody. Tablice rejestracyjne muszą być zasłonięte.
 
 Film: `site/media/rolka-h264.mp4`. Musi być w formacie H.264 z dźwiękiem AAC, bo wiele telefonów (zwłaszcza iPhone) nie
 odtwarza VP9; pilnuje tego test. `rolka.mp4` to oryginał w VP9, strona go nie używa. Lżejsza kopia `rolka-sd.mp4` służy
