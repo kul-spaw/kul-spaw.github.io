@@ -111,8 +111,7 @@ Robi to właściciel serwisu, na koncie Google serwisu, około 15 minut:
 1. W console.cloud.google.com utwórz projekt i konto rozliczeniowe **na firmę serwisu**. Google wymaga karty.
    Płatnikiem musi być serwis: w Unii warunki Google pozwalają pokazywać te dane tylko firmie, której punkt opisują.
 2. Włącz dwie usługi: „Maps JavaScript API” oraz „Places API (New)”.
-3. Utwórz klucz API i ogranicz go. Aplikacje: witryny, tylko adres strony (`https://kul-spaw.github.io/*`, potem też
-   własna domena). Interfejsy: tylko dwie usługi z punktu 2.
+3. Utwórz klucz API i ogranicz go. Aplikacje: witryny, tylko adres strony (`https://kulspaw.pl/*`). Interfejsy: tylko dwie usługi z punktu 2.
 4. Google Maps Platform, Quotas, „Places API (New)”: ustaw dzienny limit zapytań o szczegóły miejsca (GetPlace) na **32**.
    Miesięcznie darmowych jest 1000, więc przy tym limicie rachunek wynosi 0 zł. Po wyczerpaniu limitu goście widzą
    do końca doby wizytówkę Google i karty. Podniesienie limitu kosztuje około 25 USD za każdy kolejny tysiąc wejść.

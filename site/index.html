@@ -11,11 +11,14 @@
 <link rel="preload" as="image" href="img/slajd1.jpg" fetchpriority="high">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/ikona-180.png">
+<link rel="canonical" href="https://kulspaw.pl/">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://kulspaw.pl/">
+<meta property="og:image" content="https://kulspaw.pl/img/slajd1.jpg">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="KUL-SPAW · Wymiana opon Czatkowy koło Tczewa">
 <meta property="og:description" content="Dokładna wymiana opon z czyszczeniem felg i piast. Zaproponuj dogodny termin, oddzwonimy. Opinie klientów w Google.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TireShop","name":"KUL-SPAW Krzysztof Kulpa","telephone":"+48605238916","address":{"@type":"PostalAddress","streetAddress":"Czatkowy 37","postalCode":"83-110","addressLocality":"Tczew","addressCountry":"PL"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"15:00"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TireShop","name":"KUL-SPAW Krzysztof Kulpa","url":"https://kulspaw.pl/","image":"https://kulspaw.pl/img/slajd1.jpg","telephone":"+48605238916","address":{"@type":"PostalAddress","streetAddress":"Czatkowy 37","postalCode":"83-110","addressLocality":"Tczew","addressCountry":"PL"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"15:00"}]}</script>
 <script>try { if (top !== self) top.location = self.location.href; } catch (e) {}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,8 +52,6 @@ img{max-width:100%}
 .postep-strony{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--iskra);transform:scaleX(0);transform-origin:left;z-index:60}
 
 /* pasek prototypu */
-.wersja{background:#1b2027;color:var(--szary-jasny);font-size:13px;text-align:center;padding:7px 16px}
-.wersja b{color:#fff;font-weight:600}
 
 /* nagłówek */
 .gora{background:var(--asfalt);color:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid var(--linia);transition:box-shadow .3s ease,background .3s ease}
@@ -590,14 +591,11 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
 /* ISO:END */
 </style>
 <noscript><style>.pokaz{opacity:1!important;transform:none!important}.gwiazdki svg{opacity:1!important;transform:none!important}</style></noscript>
-<!-- Do dnia publikacji strona jest ukryta przed wyszukiwarkami. Przy starcie usunąć poniższą linię (docs/WDROZENIE.md). -->
-<meta name="robots" content="noindex">
 <link rel="stylesheet" href="v2/efekty.css?v=05927e3f">
 </head>
 <body>
 
 <div class="postep-strony" id="postepStrony" aria-hidden="true"></div>
-<div class="wersja" id="wersjaDemo"><b>Wersja próbna.</b> Formularz już działa: wysłana wiadomość trafi na telefon serwisu.</div>
 
 <header class="gora" id="naglowek">
   <div class="kontener">
@@ -873,7 +871,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
       <img src="img/logo-240.png" width="240" height="197" loading="lazy" alt="Logo KUL-SPAW: wulkanizacja, spawanie aluminium">
       <span>KUL-SPAW Krzysztof Kulpa<br>Czatkowy 37, 83-110 Tczew · NIP 5931084510</span>
     </div>
-    <span id="stopkaDemo">Wersja próbna z 28.12.2026</span>
+    <a href="polityka-prywatnosci.html">Polityka prywatności</a>
   </div>
 </footer>
 

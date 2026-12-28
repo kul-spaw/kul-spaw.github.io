@@ -4,9 +4,8 @@ Strona internetowa serwisu opon KUL-SPAW Krzysztof Kulpa (Czatkowy 37, 83-110 Tc
 w którym klient wskazuje dogodny termin i wysyła do serwisu gotową wiadomość przez WhatsApp albo SMS-em. Projekt jest samodzielny: zwykłe pliki
 HTML, bez frameworków i bez etapu kompilacji strony.
 
-Stan na 28.12.2026: **wersja próbna pod adresem https://kul-spaw.github.io/**. Na stronie nie ma cen: serwis podaje je
-telefonicznie. Strona nie zbiera danych i nie potrzebuje serwera: termin potwierdza serwis przez telefon. Do dnia startu strona ma znacznik `noindex`, więc
-wyszukiwarki jej nie pokazują.
+Stan na 28.12.2026: **strona działa pod adresem https://kulspaw.pl/**. Na stronie nie ma cen: serwis podaje je
+telefonicznie. Strona nie zbiera danych i nie potrzebuje serwera: termin potwierdza serwis przez telefon.
 
 ## Co jest w repozytorium
 
