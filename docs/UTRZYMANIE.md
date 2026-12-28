@@ -9,7 +9,9 @@ Wszystko jest w obiekcie `CFG` na początku skryptu w `site/index.html` (szukaj:
 | Co | Gdzie |
 |---|---|
 | Numer telefonu | `CFG.telefon` oraz odnośniki `tel:` w treści strony (szukaj: `605`) |
-| Czas rezerwowany na usługę (minuty) | `CFG.okno` |
+| Czas wizyty (minuty), od niego zależą godziny do wyboru | `CFG.okno` |
+| Numer, na który idą wiadomości z formularza | `CFG.whatsapp` (format `48605238916`) |
+| Treść wiadomości do serwisu | funkcja `wiadomosc()` |
 | Godziny otwarcia | `CFG.godziny` (1 = poniedziałek, 6 = sobota) |
 
 **Uwaga:** godziny i czasy usług są zapisane w dwóch miejscach: w `CFG` na stronie i w `USTAWIENIA`
@@ -19,13 +21,14 @@ w `backend/Code.gs`. Muszą być takie same. Po zmianie w `Code.gs` trzeba wdro�
 Po zmianie w `backend/Code.gs` uruchom testy:
 
 ```
+node tests/test_formularza.mjs
 node tests/test_zaplecza.mjs
 ```
 
 ## Ceny
 
 Na stronie nie ma cen: serwis podaje je telefonicznie (decyzja z 9.12.2026). Mówią o tym dwa miejsca
-w `site/index.html`: wstęp sekcji „Usługi serwisu” i dolny pasek formularza rezerwacji (szukaj: `O cenę zapytaj`).
+w `site/index.html`: wstęp sekcji „Usługi serwisu” i dolny pasek formularza (szukaj: `O cenę zapytaj`).
 Gdyby ceny miały wrócić, najprościej dopisać je w kartach usług (elementy `article class="usluga"`).
 
 ## Dzień wolny, urlop, wizyta umówiona telefonicznie
@@ -92,8 +95,6 @@ Folder `dist/` nie trafia do repozytorium.
 
 | Objaw | Co sprawdzić |
 |---|---|
-| Strona pokazuje „Wersja robocza do pokazania” | `CFG.api` jest puste. |
-| Formularz w kroku terminu prosi o telefon zamiast pokazać godziny | Zaplecze nie odpowiada: otwórz adres z `CFG.api` w przeglądarce, powinien zwrócić `{"ok":true,...}`. Sprawdź, czy wdrożenie ma dostęp „Każdy”. |
-| Rezerwacje nie przychodzą e-mailem | W Apps Script: Wykonania. Tam widać błędy. Uruchom `testKonfiguracji`. |
+| Klient mówi, że wysłał wiadomość, a jej nie ma | Strona tylko otwiera WhatsApp albo SMS. Klient musi tam nacisnąć Wyślij. Sprawdź też folder „Prośby o wiadomość” i spam w telefonie. |
 | Nowa usługa zewnętrzna (np. inny odtwarzacz) nie ładuje się | Dopisz jej adres do polityki CSP w nagłówku `site/index.html`. |
 | Po zmianie nic się nie zmieniło na stronie | GitHub Pages trzyma kopię przez około 10 minut. Sprawdź też zakładkę Actions: czy publikacja się udała. |

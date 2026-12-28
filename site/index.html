@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KUL-SPAW · Wymiana opon Czatkowy koło Tczewa</title>
-<meta name="description" content="Dokładna wymiana opon z czyszczeniem felg i piast, wyważanie, naprawa opon i spawanie felg w Czatkowach koło Tczewa. Zarezerwuj termin online.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://lh3.googleusercontent.com https://maps.gstatic.com https://maps.googleapis.com; media-src 'self' data:; frame-src https://www.google.com https://challenges.cloudflare.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://maps.googleapis.com https://places.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="description" content="Dokładna wymiana opon z czyszczeniem felg i piast, wyważanie, naprawa opon i spawanie felg w Czatkowach koło Tczewa. Zaproponuj dogodny termin przez WhatsApp.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://lh3.googleusercontent.com https://maps.gstatic.com https://maps.googleapis.com; media-src 'self' data:; frame-src https://www.google.com; connect-src 'self' https://maps.googleapis.com https://places.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0f1216">
 <link rel="preload" as="image" href="img/slajd1.jpg" fetchpriority="high">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="KUL-SPAW · Wymiana opon Czatkowy koło Tczewa">
-<meta property="og:description" content="Dokładna wymiana opon z czyszczeniem felg i piast. Rezerwacja terminu online, opinie klientów w Google.">
+<meta property="og:description" content="Dokładna wymiana opon z czyszczeniem felg i piast. Zaproponuj dogodny termin, oddzwonimy. Opinie klientów w Google.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TireShop","name":"KUL-SPAW Krzysztof Kulpa","telephone":"+48605238916","address":{"@type":"PostalAddress","streetAddress":"Czatkowy 37","postalCode":"83-110","addressLocality":"Tczew","addressCountry":"PL"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"15:00"}]}</script>
 <script>try { if (top !== self) top.location = self.location.href; } catch (e) {}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,7 +135,7 @@ img{max-width:100%}
 .atuty dt{color:#b9c1cc}
 .atuty dd{margin:0;font-weight:700;color:#fff;text-align:right;white-space:nowrap}
 
-/* formularz rezerwacji */
+/* formularz terminu */
 .karta{background:#fff;color:var(--tusz);border-radius:22px;box-shadow:var(--cien);overflow:hidden}
 .k-gora{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 24px 0}
 .k-gora h2{font-size:21px;font-weight:800}
@@ -170,19 +170,17 @@ img{max-width:100%}
 .dzien[aria-pressed="true"]{border-color:var(--iskra);background:var(--iskra-tlo)}
 .godziny{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
 .godz{padding:10px 0;border:1.5px solid #dcd7cc;border-radius:10px;background:#fff;font:600 15px var(--f-tekst);cursor:pointer;transition:transform .12s,border-color .12s}
-.godz:not([disabled]):hover{transform:translateY(-2px);border-color:var(--tusz)}
+.godz:hover{transform:translateY(-2px);border-color:var(--tusz)}
 .godz[aria-pressed="true"]{border-color:var(--iskra);background:var(--iskra);color:#14110e}
-.godz[disabled]{background:var(--papier);color:#b9b3a6;text-decoration:line-through;cursor:not-allowed;border-color:transparent}
 .niewiem{width:100%;margin-top:12px;padding:12px 14px;border:1.5px dashed #c9c3b6;border-radius:var(--r-m);background:transparent;font:600 14.5px var(--f-tekst);color:var(--tusz);cursor:pointer;text-align:center}
 .niewiem:hover{border-color:var(--tusz)}
 .niewiem[aria-pressed="true"]{border-style:solid;border-color:var(--iskra);background:var(--iskra-tlo)}
 .info-czas{display:flex;gap:10px;align-items:flex-start;background:var(--papier);border-radius:var(--r-m);padding:10px 12px;font-size:13.5px;line-height:1.45;color:#3c434d;margin:0 0 12px}
 .info-czas svg{width:18px;height:18px;color:var(--iskra-ciemna);flex:none;margin-top:1px}
-.laduje{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--szary);margin:18px 0 22px}
-.laduje i{width:20px;height:20px;border-radius:50%;border:3px solid var(--papier-2);border-top-color:var(--iskra);animation:kolko .8s linear infinite;flex:none}
-@keyframes kolko{to{transform:rotate(360deg)}}
-.blad-termin{font-size:13.5px;color:#c0392b;margin:10px 0 0}
-.pulapka{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.wyslij{display:grid;gap:10px;margin-top:16px}
+.wyslij .przycisk{width:100%;justify-content:center;text-align:center}
+.wyslij .drugi{background:#fff;color:var(--tusz);border:1.5px solid #c9c3b6}
+.wyslij .drugi:hover{border-color:var(--tusz)}
 .opinia .foto{width:42px;height:42px;border-radius:50%;flex:none;object-fit:cover}
 .opinia p{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .opinia .kiedy{display:block;font-size:12.5px;color:var(--szary-jasny)}
@@ -375,7 +373,7 @@ footer .stopka-logo{display:flex;align-items:center;gap:16px}
 footer .stopka-logo img{height:84px;width:auto}
 
 .pasek-mobil{display:none}
-#rezerwacja{scroll-margin-top:84px}
+#termin{scroll-margin-top:84px}
 .dokladnie .nadtytul{color:#b84a00}
 .pytanie:focus{outline:none}
 .tylko-dotyk{display:none}
@@ -397,7 +395,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
 }
 
 @media (min-width:981px) and (max-width:1180px){
-  .hero-akcje{flex-direction:column;align-items:flex-start}   /* przyciski jeden pod drugim: nie wchodzą pod kartę rezerwacji */
+  .hero-akcje{flex-direction:column;align-items:flex-start}   /* przyciski jeden pod drugim: nie wchodzą pod kartę z formularzem */
 }
 @media (max-width:980px){
   .gora nav a:not(.tel){display:none}
@@ -599,7 +597,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
 <body>
 
 <div class="postep-strony" id="postepStrony" aria-hidden="true"></div>
-<div class="wersja" id="wersjaDemo"><b>Wersja robocza do pokazania.</b> Terminy i zakres usług są przykładowe, a zgłoszenia nigdzie nie trafiają.</div>
+<div class="wersja" id="wersjaDemo"><b>Wersja próbna.</b> Formularz już działa: wysłana wiadomość trafi na telefon serwisu.</div>
 
 <header class="gora" id="naglowek">
   <div class="kontener">
@@ -634,9 +632,9 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
         <span class="nadtytul wjedz">Serwis opon · Czatkowy koło Tczewa</span>
         <h1 class="wjedz" style="--d:.1s" aria-label="Wymiana opon bez kolejki, dokładnie i na czas">Wymiana opon
           <span class="rotator" id="rotator" aria-hidden="true"><em class="widoczne">bez kolejki.</em><em>dokładnie.</em><em>na czas.</em></span></h1>
-        <p class="lid wjedz" style="--d:.22s">Wybierz auto i godzinę. Przy wymianie czyścimy każdą felgę i wyważamy każde koło.</p>
+        <p class="lid wjedz" style="--d:.22s">Wskaż auto i dogodny termin. Przy wymianie czyścimy każdą felgę i wyważamy każde koło.</p>
         <div class="hero-akcje wjedz" style="--d:.34s">
-          <a class="przycisk glowny duzy" href="#rezerwacja">Zarezerwuj termin
+          <a class="przycisk glowny duzy" href="#termin">Zaproponuj termin
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
           <a class="przycisk obrys" href="tel:+48605238916">Zadzwoń: 605 238 916</a>
         </div>
@@ -661,10 +659,10 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
           <dl><dt>Pon–pt</dt><dd>9:00–17:00</dd><dt>Sobota</dt><dd>9:00–15:00</dd></dl></li>
       </ul>
 
-      <!-- FORMULARZ REZERWACJI -->
-      <div class="karta" id="rezerwacja" aria-live="polite">
+      <!-- FORMULARZ TERMINU -->
+      <div class="karta" id="termin" aria-live="polite">
         <div class="k-gora">
-          <h2>Rezerwacja w minutę</h2>
+          <h2>Zaproponuj termin</h2>
           <span class="k-krok" id="kKrok">Krok 1 z 6</span>
         </div>
         <div class="postep"><i id="kPostep"></i></div>
@@ -683,8 +681,8 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
 
 <div class="tasma" aria-hidden="true">
   <div class="tasma-tor">
-    <div class="tasma-pol"><span>Wymiana opon</span><i></i><span>Czyszczenie felg</span><i></i><span>Wyważanie</span><i></i><span>Spawanie felg aluminiowych</span><i></i><span>Naprawa opon</span><i></i><span>Niski profil</span><i></i><span>Rezerwacja online</span><i></i></div>
-    <div class="tasma-pol"><span>Wymiana opon</span><i></i><span>Czyszczenie felg</span><i></i><span>Wyważanie</span><i></i><span>Spawanie felg aluminiowych</span><i></i><span>Naprawa opon</span><i></i><span>Niski profil</span><i></i><span>Rezerwacja online</span><i></i></div>
+    <div class="tasma-pol"><span>Wymiana opon</span><i></i><span>Czyszczenie felg</span><i></i><span>Wyważanie</span><i></i><span>Spawanie felg aluminiowych</span><i></i><span>Naprawa opon</span><i></i><span>Niski profil</span><i></i><span>Termin przez WhatsApp</span><i></i></div>
+    <div class="tasma-pol"><span>Wymiana opon</span><i></i><span>Czyszczenie felg</span><i></i><span>Wyważanie</span><i></i><span>Spawanie felg aluminiowych</span><i></i><span>Naprawa opon</span><i></i><span>Niski profil</span><i></i><span>Termin przez WhatsApp</span><i></i></div>
   </div>
 </div>
 
@@ -765,9 +763,9 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
       </div>
       <div class="pokaz" style="--op:.12s">
         <h3>A tak to wygląda naprawdę</h3>
-        <p>Krótki film z naszego warsztatu w Czatkowach. Jeśli chcesz, żeby Twoje koła były zrobione tak samo dokładnie, wybierz termin. Zajmie Ci to minutę.</p>
+        <p>Krótki film z naszego warsztatu w Czatkowach. Jeśli chcesz, żeby Twoje koła były zrobione tak samo dokładnie, zaproponuj termin. Zajmie Ci to minutę.</p>
         <div class="hero-akcje">
-          <a class="przycisk glowny" href="#rezerwacja">Zarezerwuj termin</a>
+          <a class="przycisk glowny" href="#termin">Zaproponuj termin</a>
           <a class="przycisk ciemny" href="https://www.facebook.com/profile.php?id=61570744534095" target="_blank" rel="noopener">Nasz profil na Facebooku</a>
         </div>
       </div>
@@ -780,8 +778,8 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
     <div class="sek-nagl pokaz"><h2>Jak to działa</h2></div>
     <ol>
       <li class="pokaz"><h3>Wybierasz auto i usługę</h3><p>Sześć krótkich pytań. Nie znasz rozmiaru kół? Wybierz „Nie wiem”, sprawdzimy na miejscu.</p></li>
-      <li class="pokaz" style="--op:.1s"><h3>Rezerwujesz godzinę</h3><p>Wolne terminy widać na bieżąco, także wieczorem i w niedzielę, kiedy telefon milczy.</p></li>
-      <li class="pokaz" style="--op:.2s"><h3>Przyjeżdżasz na gotowe</h3><p>Potwierdzamy rezerwację. O umówionej godzinie stanowisko czeka tylko na Ciebie.</p></li>
+      <li class="pokaz" style="--op:.1s"><h3>Wskazujesz dogodny termin</h3><p>O każdej porze, także wieczorem i w niedzielę. Wiadomość do serwisu ułoży się sama.</p></li>
+      <li class="pokaz" style="--op:.2s"><h3>Przyjeżdżasz na gotowe</h3><p>Dzwonimy i potwierdzamy termin albo znajdujemy razem inny. O umówionej godzinie stanowisko czeka tylko na Ciebie.</p></li>
     </ol>
   </div>
 </section>
@@ -855,7 +853,7 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
           <li data-dni="6"><span>Sobota</span><b>9:00 – 15:00</b></li>
           <li data-dni="0" class="zamk"><span>Niedziela</span><b>zamknięte</b></li>
         </ul>
-        <p class="uwaga">Rezerwacja online działa całą dobę. Na zgłoszenia z wieczora odpowiadamy rano.</p>
+        <p class="uwaga">Termin możesz zaproponować o każdej porze. Na wiadomości z wieczora odpowiadamy rano.</p>
       </div>
     </div>
     <div class="dojazd-prawa pokaz" style="--op:.12s">
@@ -875,13 +873,13 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
       <img src="img/logo-240.png" width="240" height="197" loading="lazy" alt="Logo KUL-SPAW: wulkanizacja, spawanie aluminium">
       <span>KUL-SPAW Krzysztof Kulpa<br>Czatkowy 37, 83-110 Tczew · NIP 5931084510</span>
     </div>
-    <span id="stopkaDemo">Wersja robocza z 9.12.2026</span>
+    <span id="stopkaDemo">Wersja próbna z 28.12.2026</span>
   </div>
 </footer>
 
 <div class="pasek-mobil">
   <a class="przycisk obrys" href="tel:+48605238916">Zadzwoń</a>
-  <a class="przycisk glowny" href="#rezerwacja">Zarezerwuj termin</a>
+  <a class="przycisk glowny" href="#termin">Zaproponuj termin</a>
 </div>
 
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-label="Powiększone zdjęcie"><img alt=""><button type="button" aria-label="Zamknij">×</button></div>
@@ -890,15 +888,11 @@ header a.tel{min-height:44px;min-width:44px;display:inline-flex;align-items:cent
 /* ===== KONFIGURACJA: wszystko, co właściciel może chcieć zmienić, jest tutaj ===== */
 const CFG = {
   telefon: "605 238 916",
-  // Adres zaplecza rezerwacji (Google Apps Script, patrz docs/WDROZENIE.md).
-  // Pusty = tryb pokazowy: terminy są udawane i nic nie jest wysyłane.
-  api: "",
-  // Opcjonalna ochrona formularza przed botami (Cloudflare Turnstile): klucz witryny. Pusty = wyłączona.
-  turnstile: "",
+  whatsapp: "48605238916",   // na ten numer klient wysyła gotową wiadomość z formularza (WhatsApp albo SMS)
   // Opinie pobierane na żywo z Google (Places API). Pusty klucz = wizytówka Google z bieżącą oceną i karty zapisane niżej w OPINIE.
   // Klucza nie wpisuje się tutaj: przy publikacji wstawia go tools/wstaw_klucz.mjs z sekretu GOOGLE_KLUCZ_OPINII (docs/WDROZENIE.md, punkt 6).
   google: { klucz: "", miejsce: "ChIJt3BMCiBn_UYR5IvWRSlMB_4" },
-  // ile minut rezerwujemy w kalendarzu na jedną wizytę (pełna wymiana z czyszczeniem felg: 1 do 1,5 godziny)
+  // ile minut trwa jedna wizyta, od tego zależy lista godzin do wyboru (pełna wymiana z czyszczeniem felg: 1 do 1,5 godziny)
   okno: { wymiana: 90, przekladka: 45, naprawa: 45, felga: 60, nw: 90 },
   godziny: { 1: [9, 17], 2: [9, 17], 3: [9, 17], 4: [9, 17], 5: [9, 17], 6: [9, 15] } // 0 = niedziela (zamknięte)
 };
@@ -923,15 +917,15 @@ const ETY = {
   usl: { wymiana: "Wymiana opon z wyważeniem", przekladka: "Przekładka kół", naprawa: "Naprawa opony", felga: "Spawanie lub naprawa felgi", nw: "Usługa do ustalenia na miejscu" }
 };
 // "nw" = klient wybrał "Nie wiem". Nic go nie blokuje: szczegóły ustala serwis na miejscu.
-const S = { krok: 0, auto: null, rozm: null, felgi: null, usl: null, nisk: false, przech: false, dzien: null, godz: null, tel: "" };
+const S = { krok: 0, auto: null, rozm: null, felgi: null, usl: null, nisk: false, przech: false, dzien: null, godz: null, tel: "", kanal: "" };
 const KROKI = 6;
 const SPOKOJNIE = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const oknoMin = () => CFG.okno[S.usl] || 90;
 const oknoInfo = () => (oknoMin() === 90
-  ? "Rezerwujemy dla Ciebie 1,5 godziny. Tyle trwa dokładna wymiana z czyszczeniem każdej felgi i wyważeniem."
-  : "Rezerwujemy dla Ciebie " + OKNO_OPIS[oknoMin()] + ".");
+  ? "Dokładna wymiana z czyszczeniem każdej felgi i wyważeniem trwa 1 do 1,5 godziny."
+  : "Na taką wizytę przewidujemy " + OKNO_OPIS[oknoMin()] + ".");
 
 function opisKol() {
   const r = S.rozm !== "nw", f = S.felgi !== "nw";
@@ -974,43 +968,42 @@ function opcja(grupa, klucz, tytul, opis, ikona) {
     ${ikona ? `<span class="ik">${ikona}</span>` : ""}<span>${tytul}${opis ? `<small>${opis}</small>` : ""}</span></button>`;
 }
 
+// Dni ustawowo wolne: stałe daty oraz Poniedziałek Wielkanocny i Boże Ciało liczone od Wielkanocy
+function swieto(d) {
+  const r = d.getFullYear(), a = r % 19, b = Math.floor(r / 100), c = r % 100, h = (19 * a + b - Math.floor(b / 4) - Math.floor((b - Math.floor((b + 8) / 25) + 1) / 3) + 15) % 30;
+  const l = (32 + 2 * (b % 4) + 2 * Math.floor(c / 4) - h - (c % 4)) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), n = h + l - 7 * m + 114;
+  const poWielkanocy = (ile) => new Date(r, Math.floor(n / 31) - 1, (n % 31) + 1 + ile).toDateString() === d.toDateString();
+  return ["1.1", "6.1", "1.5", "3.5", "15.8", "1.11", "11.11", "24.12", "25.12", "26.12"].includes(d.getDate() + "." + (d.getMonth() + 1)) || poWielkanocy(1) || poWielkanocy(60);
+}
 function dniLista() {
   const out = [], d = new Date(); d.setHours(0, 0, 0, 0);
-  while (out.length < 10) { d.setDate(d.getDate() + 1); if (CFG.godziny[d.getDay()]) out.push(new Date(d)); }
+  while (out.length < 10) { d.setDate(d.getDate() + 1); if (CFG.godziny[d.getDay()] && !swieto(d)) out.push(new Date(d)); }
   return out;
 }
-function sloty(d) {
-  const [od, doo] = CFG.godziny[d.getDay()], out = [];
-  const okno = oknoMin();
-  for (let m = od * 60, i = 0; m + okno <= doo * 60; m += okno, i++) {
-    const zajete = (d.getDate() * 31 + i * 17 + d.getMonth()) % 4 === 0; // w prototypie zajętość jest udawana
-    out.push({ t: String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0"), zajete });
-  }
+function godzinyDnia(d) {
+  const [od, doo] = CFG.godziny[d.getDay()], out = [], okno = oknoMin();
+  for (let m = od * 60; m + okno <= doo * 60; m += okno) out.push(String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0"));
   return out;
 }
 const dzienKlucz = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
 const dzienOpis = (d) => d.toLocaleDateString("pl-PL", { weekday: "long", day: "numeric", month: "long" });
 
-/* ---- tryb produkcyjny: prawdziwe terminy i wysyłka rezerwacji przez CFG.api ---- */
-const API = { terminy: null, dla: null, laduje: false, wysylam: false, komunikat: "", odrzucone: {}, token: "", captcha: false };
-const NA_ZYWO = () => Boolean(CFG.api);
-async function pobierzTerminy() {
-  API.laduje = true; widok();
-  try {
-    const odp = await fetch(CFG.api + "?action=slots&usluga=" + encodeURIComponent(S.usl), { cache: "no-store" });
-    const j = await odp.json();
-    if (!j.ok || !Array.isArray(j.dni)) throw new Error("zła odpowiedź");
-    API.terminy = j.dni.map((d) => ({ klucz: String(d.data), data: new Date(d.data + "T12:00:00"), sloty: d.terminy.map((t) => ({ t: String(t.t), zajete: !t.wolny })) }))
-      .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d.klucz) && d.sloty.every((x) => /^\d{2}:\d{2}$/.test(x.t)));
-    API.dla = S.usl;
-  } catch (e) { API.terminy = null; API.dla = null; }
-  API.laduje = false; widok();
+/* ---- wiadomość do serwisu ----
+   Klient niczego nie rezerwuje: wskazuje dogodny termin, a serwis potwierdza go telefonicznie albo ustala inny.
+   Strona nic nie wysyła ani nie zapisuje. Układa wiadomość, którą klient sam wysyła przez WhatsApp albo SMS-em. */
+function wiadomosc() {
+  const tel = S.godz === "tel", d = new Date((S.dzien || dzienKlucz(new Date())) + "T12:00:00");
+  const dod = [S.nisk && zNisk() ? "niski profil" : "", S.przech && zPrzech() ? "przechowanie opon" : ""].filter(Boolean).join(", ");
+  return ["Dzień dobry, piszę ze strony KUL-SPAW.",
+    tel ? "Proszę o telefon, ustalimy termin." : "Dogodny termin: " + dzienOpis(d) + ", godz. " + S.godz + ". Proszę o potwierdzenie.",
+    "Usługa: " + ETY.usl[S.usl] + (dod ? " + " + dod : "") + ".",
+    "Auto: " + ETY.auto[S.auto] + ", " + opisKol() + ".",
+    "Mój telefon: " + S.tel].join("\n");
 }
-function dniZeSlotami() {
-  // termin, którego serwer właśnie odmówił, pokazujemy jako zajęty nawet wtedy, gdy lista z serwera jeszcze o tym nie wie
-  if (NA_ZYWO()) return (API.terminy || []).map((d) => ({ ...d, sloty: d.sloty.map((x) => (API.odrzucone[d.klucz + " " + x.t] ? { ...x, zajete: true } : x)) }));
-  return dniLista().map((d) => ({ klucz: dzienKlucz(d), data: d, sloty: sloty(d) }));
-}
+const bezOgonkow = (s) => s.replace(/ł/g, "l").replace(/Ł/g, "L").replace(/–/g, "-").normalize("NFD").replace(/[\u0300-\u036f]/g, "");   // SMS bez polskich znaków jest krótszy i tańszy
+const linkWa = () => "https://wa.me/" + CFG.whatsapp + "?text=" + encodeURIComponent(wiadomosc());
+const linkSms = () => "sms:+" + CFG.whatsapp + "?&body=" + encodeURIComponent(bezOgonkow(wiadomosc()));   // "?&" rozumieją i Android, i iPhone
+const DOTYK = window.matchMedia("(pointer: coarse)").matches;                                              // SMS-a proponujemy tylko na telefonie
 
 let ostatniKrok = -1;
 function widok() {
@@ -1043,53 +1036,37 @@ function widok() {
         ${zPrzech() ? `<label class="dodatek"><input type="checkbox" id="dPrzech" ${S.przech ? "checked" : ""}>Przechowanie opon do następnego sezonu</label>` : ""}
       </div>` : ""}`;
   } else if (k === 4) {
-    const przyciskTel = `<button type="button" class="niewiem" id="kTel" aria-pressed="${S.godz === "tel"}">Nie wiem jeszcze. Zadzwońcie do mnie, ustalimy termin.</button>`;
-    const dni = dniZeSlotami();
-    if (NA_ZYWO() && API.laduje) {
-      h = `<p class="pytanie">Kiedy Ci pasuje?</p><p class="laduje" role="status"><i></i>Sprawdzam wolne terminy…</p>${przyciskTel}`;
-    } else if (!dni.length) {
-      h = `<p class="pytanie">Kiedy Ci pasuje?</p><p class="info-czas" role="alert"><span>Nie udało się teraz pobrać wolnych terminów. Zostaw numer, a oddzwonimy i ustalimy termin, albo zadzwoń: <a href="tel:+48605238916">${CFG.telefon}</a>.</span></p>${przyciskTel}`;
-    } else {
-      if (!dni.some((d) => d.klucz === S.dzien)) S.dzien = (dni.find((d) => d.sloty.some((x) => !x.zajete)) || dni[0]).klucz;
-      const wybr = dni.find((d) => d.klucz === S.dzien);
-      h = `<p class="pytanie">Kiedy Ci pasuje?</p>
+    const dni = dniLista();
+    if (!dni.some((d) => dzienKlucz(d) === S.dzien)) S.dzien = dzienKlucz(dni[0]);
+    const wybr = dni.find((d) => dzienKlucz(d) === S.dzien);
+    h = `<p class="pytanie">Jaki termin Ci pasuje?</p><p class="podp">Wskaż dogodną porę. Zadzwonimy i potwierdzimy ją albo znajdziemy razem inną.</p>
       <p class="info-czas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>${oknoInfo()}</span></p>
-      <p class="podp" style="margin-bottom:10px">${dzienOpis(wybr.data)}</p>
-      <div class="dni" role="group" aria-label="Dzień">${dni.map((d) => `<button type="button" class="dzien" data-d="${d.klucz}" aria-pressed="${d.klucz === S.dzien}"><span>${d.data.toLocaleDateString("pl-PL", { weekday: "short" }).replace(".", "")}</span><b>${d.data.getDate()}.${String(d.data.getMonth() + 1).padStart(2, "0")}</b></button>`).join("")}</div>
-      <div class="godziny" role="group" aria-label="Godzina">${wybr.sloty.map((x) => `<button type="button" class="godz" data-t="${x.t}" ${x.zajete ? "disabled aria-label=\"" + x.t + ", zajęte\"" : ""} aria-pressed="${S.godz === x.t}">${x.t}</button>`).join("")}</div>
-      ${wybr.sloty.every((x) => x.zajete) ? `<p class="blad-termin" style="color:var(--szary)">Tego dnia nie ma już wolnych terminów. Wybierz inny dzień.</p>` : ""}
-      ${przyciskTel}`;
-      if (API.komunikat) h = h.replace('<div class="dni"', `<p class="blad-termin" role="alert" style="margin:0 0 12px;padding:10px 12px;border-radius:10px;background:#fdecea;font-size:14.5px;font-weight:600">${API.komunikat}</p><div class="dni"`);
-    }
+      <p class="podp" style="margin-bottom:10px">${dzienOpis(wybr)}</p>
+      <div class="dni" role="group" aria-label="Dzień">${dni.map((d) => `<button type="button" class="dzien" data-d="${dzienKlucz(d)}" aria-pressed="${d === wybr}"><span>${d.toLocaleDateString("pl-PL", { weekday: "short" }).replace(".", "")}</span><b>${d.getDate()}.${String(d.getMonth() + 1).padStart(2, "0")}</b></button>`).join("")}</div>
+      <div class="godziny" role="group" aria-label="Godzina">${godzinyDnia(wybr).map((g) => `<button type="button" class="godz" data-t="${g}" aria-pressed="${S.godz === g}">${g}</button>`).join("")}</div>
+      <button type="button" class="niewiem" id="kTel" aria-pressed="${S.godz === "tel"}">Nie wiem jeszcze. Zadzwońcie do mnie, ustalimy termin.</button>`;
   } else if (k === 5) {
     h = `<p class="pytanie">Ostatni krok: numer telefonu</p><p class="podp">Jeżeli zostawisz swój telefon, zadzwonimy i ${S.godz === "tel" ? "ustalimy" : "potwierdzimy"} termin.</p>
       <div class="pola">
-        <div class="pole szer"><label for="fTel">Telefon</label><input id="fTel" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 100 200" value="${esc(S.tel)}"><span class="blad" id="bTel"></span></div>
-        <div class="pulapka" aria-hidden="true"><label>Strona www<input id="fStrona" tabindex="-1" autocomplete="off"></label></div>
+        <div class="pole szer"><label for="fTel">Telefon</label><input id="fTel" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 100 200" value="${esc(S.tel)}"><span class="blad" id="bTel" role="alert"></span></div>
       </div>
-      <div id="kCaptcha"></div>
-      <span class="blad" id="bWyslij" role="alert" style="font-size:13px;color:#c0392b"></span>
-      <p class="zgoda">Numeru użyje tylko KUL-SPAW Krzysztof Kulpa, żeby umówić tę wizytę. Szczegóły: <a href="polityka-prywatnosci.html">polityka prywatności</a>.<br>Wolisz nie zostawiać numeru? Zadzwoń: <a href="tel:+48605238916">${CFG.telefon}</a>.</p>`;
+      <div class="wyslij">
+        <a class="przycisk glowny" data-kanal="wa" href="https://wa.me/${CFG.whatsapp}" target="_blank" rel="noopener">Wyślij przez WhatsApp</a>
+        ${DOTYK ? `<a class="przycisk drugi" data-kanal="sms" href="sms:+${CFG.whatsapp}">Wyślij SMS-em</a>` : ""}
+      </div>
+      <p class="zgoda">Otworzy się gotowa wiadomość do serwisu, wystarczy nacisnąć Wyślij. Strona nie zapisuje Twojego numeru. Szczegóły: <a href="polityka-prywatnosci.html">polityka prywatności</a>.<br>Wolisz porozmawiać? Zadzwoń: <a href="tel:+48605238916">${CFG.telefon}</a>.</p>`;
   } else {
-    const tel = S.godz === "tel", d = new Date((S.dzien || dzienKlucz(new Date())) + "T12:00:00");
-    const dod = [S.nisk && zNisk() ? "niski profil" : "", S.przech && zPrzech() ? "przechowanie" : ""].filter(Boolean).join(", ");
-    const potwierdzenie = "Zadzwonimy pod " + esc(S.tel) + (tel ? " i ustalimy termin." : " i potwierdzimy termin: " + dzienOpis(d) + ", godz. " + S.godz + ".");
+    const tel = S.godz === "tel", d = new Date((S.dzien || dzienKlucz(new Date())) + "T12:00:00"), sms = S.kanal === "sms";
     h = `<div class="gotowe">
-      <div class="znak"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
-      <h3>Dziękujemy!</h3>
-      <p>${potwierdzenie}</p>
-      <div class="sms"><small>Taką wiadomość dostaje serwis</small>
-        ${tel ? "Prośba o termin, oddzwonić." : "Nowa rezerwacja: " + d.toLocaleDateString("pl-PL", { weekday: "short", day: "numeric", month: "numeric" }) + ", " + S.godz + ", okno " + oknoMin() + " min."} Tel. ${esc(S.tel)}. ${ETY.auto[S.auto]}, ${opisKol()}. ${ETY.usl[S.usl]}${dod ? " + " + dod : ""}.</div>
-      <p class="demo">To prototyp: zgłoszenie nie zostało nigdzie wysłane. <a href="#" id="kOdNowa">Zacznij od nowa</a></p></div>`;
-    if (NA_ZYWO()) h = `<div class="gotowe">
-      <div class="znak"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
-      <h3>Dziękujemy!</h3>
-      <p>${potwierdzenie}</p>
-      <p class="demo" style="font-size:14px">Zgłoszenie dotarło do serwisu. Jeśli plany się zmienią, zadzwoń: <a href="tel:+48605238916">${CFG.telefon}</a>.</p>
-      <p class="demo"><a href="#" id="kOdNowa">Zarezerwuj kolejną wizytę</a></p></div>`;
+      <div class="znak"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></div>
+      <h3>Teraz naciśnij Wyślij ${sms ? "w SMS-ie" : "w WhatsAppie"}</h3>
+      <p>Wiadomość jest gotowa. Dotrze do serwisu dopiero, gdy ją wyślesz.</p>
+      <p>Zadzwonimy pod ${esc(S.tel)} i ${tel ? "ustalimy termin." : "potwierdzimy termin: " + dzienOpis(d) + ", godz. " + S.godz + ". Jeśli będzie zajęty, znajdziemy razem inny."}</p>
+      <div class="wyslij"><a class="przycisk drugi" href="tel:+48605238916">Zadzwoń: ${CFG.telefon}</a></div>
+      <p class="demo">Nic się nie otworzyło? <a data-kanal="wa" href="${esc(linkWa())}" target="_blank" rel="noopener">WhatsApp</a>${DOTYK ? ` albo <a data-kanal="sms" href="${esc(linkSms())}">SMS</a>` : ""}. <a href="#" id="kOdNowa">Zacznij od nowa</a></p></div>`;
   }
   // klawiatura i czytniki ekranu: po przerysowaniu fokus wraca na ten sam przycisk, a po zmianie kroku idzie na pytanie
-  const mial = document.activeElement, wKarcie = mial && $("rezerwacja").contains(mial);
+  const mial = document.activeElement, wKarcie = mial && $("termin").contains(mial);
   const tenSam = !wKarcie ? "" : mial.id && T.contains(mial) ? "#" + mial.id : mial.dataset.g ? `.opcja[data-g="${mial.dataset.g}"][data-k="${mial.dataset.k}"]` : mial.dataset.d ? `.dzien[data-d="${mial.dataset.d}"]` : mial.dataset.t ? `.godz[data-t="${mial.dataset.t}"]` : "";
   T.innerHTML = h;
   const zmianaKroku = k !== ostatniKrok, pierwszy = ostatniKrok === -1;
@@ -1098,24 +1075,22 @@ function widok() {
     const cel = (!zmianaKroku && tenSam && T.querySelector(tenSam)) || T.querySelector(".pytanie, .gotowe h3");
     if (cel) { if (!cel.matches("button, input, a")) cel.tabIndex = -1; cel.focus({ preventScroll: true }); }
   }
-  if (k === 5) captcha();
 
   const koniec = k >= KROKI;
-  $("kKrok").textContent = koniec ? "Gotowe" : `Krok ${k + 1} z ${KROKI}`;
+  $("kKrok").textContent = koniec ? "Prawie gotowe" : `Krok ${k + 1} z ${KROKI}`;
   $("kPostep").style.width = (koniec ? 100 : Math.round((k / KROKI) * 100) + 8) + "%";
   $("kDol").hidden = koniec;
   $("kSuma").hidden = k === 5;          // na ostatnim kroku miejsce zajmują przyciski
   $("kWstecz").hidden = k === 0;
   const dalej = $("kDalej");
-  dalej.hidden = k < 3;
-  dalej.textContent = k === 5 ? (S.godz === "tel" ? "Proszę o telefon" : "Rezerwuję termin") : "Dalej";
+  dalej.hidden = k < 3 || k === 5;      // na ostatnim kroku wysyłają przyciski WhatsApp i SMS
   dalej.disabled = (k === 3 && !S.usl) || (k === 4 && !S.godz);
 }
 
 $("kTresc").addEventListener("click", (e) => {
   const o = e.target.closest(".opcja");
   if (o) {
-    if (o.dataset.g === "usl" && S.usl !== o.dataset.k && S.godz !== "tel") S.godz = null; // inna usługa = inne okna czasowe
+    if (o.dataset.g === "usl" && S.usl !== o.dataset.k && S.godz !== "tel") S.godz = null; // inna usługa = inna lista godzin
     S[o.dataset.g] = o.dataset.k;
     if (S.krok < 3) { S.krok++; }
     return widok();
@@ -1123,7 +1098,16 @@ $("kTresc").addEventListener("click", (e) => {
   const d = e.target.closest(".dzien");
   if (d) { S.dzien = d.dataset.d; S.godz = null; return widok(); }
   const g = e.target.closest(".godz");
-  if (g && !g.disabled) { S.godz = g.dataset.t; API.komunikat = ""; return widok(); }
+  if (g) { S.godz = g.dataset.t; return widok(); }
+  const w = e.target.closest("a[data-kanal]");
+  if (w) {
+    const cyfry = S.tel.replace(/\D/g, "").replace(/^48(?=\d{9}$)/, "");
+    if (cyfry.length !== 9) { e.preventDefault(); $("bTel").textContent = "Podaj 9 cyfr numeru, żebyśmy mogli oddzwonić."; $("fTel").focus(); return; }
+    S.tel = cyfry.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3"); S.kanal = w.dataset.kanal;
+    w.href = S.kanal === "sms" ? linkSms() : linkWa();      // przeglądarka otworzy ten adres zaraz po kliknięciu
+    if (S.krok === 5) setTimeout(() => { S.krok = 6; widok(); }, 400);
+    return;
+  }
   if (e.target.closest("#kTel")) { S.godz = "tel"; S.krok++; return widok(); }
   if (e.target.id === "kOdNowa") { e.preventDefault(); Object.assign(S, { krok: 0, auto: null, rozm: null, felgi: null, usl: null, nisk: false, przech: false, dzien: null, godz: null }); widok(); }
 });
@@ -1132,59 +1116,13 @@ $("kTresc").addEventListener("change", (e) => {
   if (e.target.id === "dPrzech") { S.przech = e.target.checked; widok(); }
 });
 $("kTresc").addEventListener("input", (e) => {
-  if (e.target.id === "fTel") { S.tel = e.target.value.trim(); $("bTel").textContent = ""; $("bWyslij").textContent = ""; }
+  if (e.target.id === "fTel") { S.tel = e.target.value.trim(); $("bTel").textContent = ""; }
 });
 $("kWstecz").addEventListener("click", () => { if (S.krok > 0) { S.krok--; widok(); } });
-$("kDalej").addEventListener("click", async () => {
-  if (API.wysylam) return;
-  if (S.krok === 5) {
-    const cyfry = S.tel.replace(/\D/g, "").replace(/^48(?=\d{9}$)/, "");
-    // pytamy tylko o telefon: im mniej danych, tym mniej obowiązków z RODO
-    if (cyfry.length !== 9) { $("bTel").textContent = "Podaj 9 cyfr numeru, żebyśmy mogli potwierdzić wizytę."; $("fTel").focus(); return; }
-    S.tel = cyfry.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3");
-    if (NA_ZYWO() && CFG.turnstile && !API.token) { $("bWyslij").textContent = "Jeszcze chwila: trwa sprawdzanie, czy nie jesteś robotem. Spróbuj za moment."; return; }
-    if (NA_ZYWO()) {
-      const pulapka = ($("fStrona") || {}).value || "", przycisk = $("kDalej");
-      API.wysylam = true; przycisk.disabled = true; przycisk.textContent = "Wysyłam…";
-      let wynik;
-      try {
-        const odp = await fetch(CFG.api, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({
-          usluga: S.usl, auto: S.auto, rozmiar: S.rozm, felgi: S.felgi, niskiProfil: S.nisk && zNisk(), przechowanie: S.przech && zPrzech(), token: API.token,
-          data: S.godz === "tel" ? "" : S.dzien, godzina: S.godz, telefon: cyfry, strona: pulapka }) });
-        wynik = await odp.json();
-      } catch (e) { wynik = { ok: false, blad: "siec" }; }
-      API.wysylam = false;
-      if (!wynik || !wynik.ok) {
-        if (wynik && wynik.blad === "termin_zajety") { API.odrzucone[S.dzien + " " + S.godz] = true; API.komunikat = "Ktoś właśnie zajął ten termin. Wybierz inny."; S.godz = null; S.krok = 4; return pobierzTerminy(); }
-        API.token = "";
-        widok();
-        const b = $("bWyslij");
-        if (wynik && wynik.blad === "za_duzo_prob") b.textContent = "Mamy teraz za dużo zgłoszeń naraz. Zadzwoń: " + CFG.telefon + ", umówimy termin od ręki.";
-        else if (wynik && wynik.blad === "zly_telefon") b.textContent = "Sprawdź numer telefonu: potrzebujemy zwykłego numeru komórkowego lub stacjonarnego.";
-        else if (wynik && wynik.blad === "zly_termin") b.textContent = "Ten termin nie jest już dostępny. Wróć i wybierz inny albo zadzwoń: " + CFG.telefon + ".";
-        else if (wynik && wynik.blad === "bot") b.textContent = "Nie udało się potwierdzić, że nie jesteś robotem. Odśwież stronę i spróbuj ponownie albo zadzwoń: " + CFG.telefon + ".";
-        else b.innerHTML = 'Nie udało się wysłać zgłoszenia. Spróbuj ponownie albo zadzwoń: <a href="tel:+48605238916">' + CFG.telefon + "</a>.";
-        return;
-      }
-    }
-  }
-  if (S.krok === 3 && NA_ZYWO()) { S.krok = 4; API.komunikat = ""; pobierzTerminy(); if (window.innerWidth < 980) $("rezerwacja").scrollIntoView({ block: "start" }); return; }
+$("kDalej").addEventListener("click", () => {
   S.krok++; widok();
-  if (window.innerWidth < 980) $("rezerwacja").scrollIntoView({ block: "start" });
+  if (window.innerWidth < 980) $("termin").scrollIntoView({ block: "start" });
 });
-// Opcjonalna CAPTCHA (Cloudflare Turnstile): działa tylko, gdy w CFG.turnstile jest klucz witryny, a w zapleczu TURNSTILE_SEKRET
-function captcha() {
-  const el = $("kCaptcha");
-  if (!CFG.turnstile || !NA_ZYWO() || !el) return;
-  const pokaz = () => { try { API.token = ""; window.turnstile.render(el, { sitekey: CFG.turnstile, language: "pl", callback: (t) => { API.token = t; }, "expired-callback": () => { API.token = ""; } }); } catch (e) {} };
-  if (window.turnstile) return pokaz();
-  if (API.captcha) return;
-  API.captcha = true;
-  const sk = document.createElement("script");
-  sk.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"; sk.async = true; sk.onload = pokaz;
-  document.head.appendChild(sk);
-}
-if (NA_ZYWO()) { $("wersjaDemo").hidden = true; $("stopkaDemo").hidden = true; }
 widok();
 
 /* ===== OŻYWIENIE STRONY ===== */
@@ -1391,9 +1329,9 @@ rysujOpinie(OPINIE, false);
   });
 })();
 
-// 6c. Dolny pasek na telefonie nie zasłania banera ani formularza rezerwacji
+// 6c. Dolny pasek na telefonie nie zasłania banera ani formularza
 (function pasek() {
-  const p = document.querySelector(".pasek-mobil"), cele = [document.querySelector(".baner"), $("rezerwacja")].filter(Boolean);
+  const p = document.querySelector(".pasek-mobil"), cele = [document.querySelector(".baner"), $("termin")].filter(Boolean);
   if (!p || !cele.length || !("IntersectionObserver" in window)) return;
   const widac = new Set();
   const io = new IntersectionObserver((w) => { w.forEach((x) => (x.isIntersecting ? widac.add(x.target) : widac.delete(x.target))); p.classList.toggle("schowany", widac.size > 0); }, { threshold: 0.12 });

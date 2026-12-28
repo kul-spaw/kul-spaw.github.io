@@ -25,8 +25,8 @@ jobs:
       url: ${{ steps.wdrozenie.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Testy zaplecza rezerwacji
-        run: node tests/test_zaplecza.mjs
+      - name: Testy formularza i nieużywanego zaplecza
+        run: node tests/test_formularza.mjs && node tests/test_zaplecza.mjs
       - name: Klucz Google do opinii na żywo (gdy ustawiono sekret)
         run: node tools/wstaw_klucz.mjs
         env:

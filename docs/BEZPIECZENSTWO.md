@@ -3,7 +3,8 @@
 ## Jak to jest zbudowane
 
 Strona to statyczne pliki. Nie ma bazy danych, panelu logowania ani haseł, więc nie ma czego „włamać”.
-Jedyny element, który przyjmuje dane, to zaplecze rezerwacji (Google Apps Script na koncie serwisu).
+Od 28.12.2026 strona nie przyjmuje ani nie wysyła żadnych danych: układa wiadomość, którą klient sam wysyła przez
+WhatsApp albo SMS-em. Zaplecze rezerwacji (Google Apps Script) jest nieużywane i niewdrożone.
 
 Dane klienta trafiają w trzy miejsca na koncie Google serwisu: wydarzenie w kalendarzu, e-mail z powiadomieniem
 i (opcjonalnie) wiersz w arkuszu. Po 90 dniach wydarzenia i wiersze usuwa automat.
@@ -13,6 +14,8 @@ zmieni), ale obowiązki są dzięki temu najmniejsze: bez zgód i okienek do zaz
 i celem oraz link do polityki prywatności. Podstawa: art. 6 ust. 1 lit. b RODO (umówienie wizyty na prośbę klienta).
 
 ## Zabezpieczenia zaplecza
+
+Dotyczy nieużywanego kodu w `backend/`, na wypadek gdyby kiedyś został wdrożony.
 
 | Zagrożenie | Co robi kod |
 |---|---|

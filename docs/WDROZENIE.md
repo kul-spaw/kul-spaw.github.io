@@ -34,6 +34,10 @@ strona się nie zaktualizuje.
 
 ## 3. Zaplecze rezerwacji (Google Apps Script)
 
+> **Od 28.12.2026 nieużywane.** Klient wskazuje dogodny termin i sam wysyła gotową wiadomość przez WhatsApp albo SMS-em,
+> a serwis potwierdza termin telefonicznie. Kod w `backend/` zostaje jako możliwość na przyszłość. Formularz, który z nim
+> współpracował, jest w historii repozytorium (wersja `d78603f`).
+
 Robi się to **na koncie Google serwisu**, bo skrypt pisze do jego kalendarza i wysyła pocztę w jego imieniu.
 
 1. Wejdź na script.google.com, kliknij Nowy projekt i nazwij go „KUL-SPAW rezerwacje”.
@@ -75,6 +79,8 @@ zapasem (kod sam ogranicza przyjmowanie zgłoszeń do 40 na dobę). Aktualne war
 
 ## 4. SMS dla serwisanta (opcjonalnie, płatne)
 
+> Dotyczy zaplecza z punktu 3, dziś nieużywane.
+
 1. Załóż konto na smsapi.pl i doładuj je (usługa przedpłacona, cennik w panelu).
 2. W panelu wygeneruj token API (OAuth) z uprawnieniem do wysyłania SMS.
 3. Wpisz `SMSAPI_TOKEN` i `SMS_NUMER` we Właściwościach skryptu, uruchom `testKonfiguracji`.
@@ -82,6 +88,10 @@ zapasem (kod sam ogranicza przyjmowanie zgłoszeń do 40 na dobę). Aktualne war
 SMS do serwisanta nie zawiera polskich znaków i mieści się w 160 znakach, więc liczy się jako jedna wiadomość.
 
 ## 5. WhatsApp dla serwisanta (opcjonalnie, bezpłatne)
+
+> Dotyczy zaplecza z punktu 3, dziś nieużywane.
+
+> Sprawdzone 28.12.2026: CallMeBot nie przyjmuje nowych numerów, a darmowa wersja jest tylko do użytku prywatnego.
 
 CallMeBot to darmowa usługa osoby trzeciej, bez gwarancji działania. Dlatego wiadomość WhatsApp zawiera tylko
 termin i rodzaj usługi, bez danych klienta. Szczegóły zawsze są w e-mailu i w kalendarzu.
