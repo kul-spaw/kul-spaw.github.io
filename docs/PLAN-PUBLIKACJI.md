@@ -23,8 +23,8 @@ Pod docelowy adres trafi po jego uwagach i po wykonaniu kroków z tej listy.
 | 3 | Testy: użyteczność, dostępność, bezpieczeństwo, szybkość | wykonawca | zrobione, wyniki w `WYNIKI-TESTOW.md` |
 | 4 | Osobne konto GitHub, repozytorium i adres testowy (GitHub Pages, ukryty przed wyszukiwarkami): https://kul-spaw.github.io/ | wykonawca | zrobione 28.12.2026 |
 | 5 | Pokazanie strony właścicielowi pod adresem testowym i zebranie uwag | wykonawca | do zrobienia |
-| 6 | Potwierdzenie treści: lista usług, przechowalnia opon, hasło „bez kolejki”, godziny | właściciel | do zrobienia |
-| 7 | Zgoda na zdjęcia, film i logo (pochodzą z wizytówki Google i Facebooka serwisu) | właściciel | do zrobienia |
+| 6 | Potwierdzenie treści: lista usług, przechowalnia opon, hasło „bez kolejki”, godziny | właściciel | potwierdzone 28.12.2026 |
+| 7 | Zgoda na zdjęcia, film i logo (pochodzą z wizytówki Google i Facebooka serwisu) | właściciel | potwierdzone 28.12.2026 |
 | 8 | Domena i podpięcie jej do GitHub Pages | właściciel lub opiekun strony | do zrobienia |
 | 9 | Wdrożenie zaplecza na koncie Google serwisu, próbne powiadomienia | właściciel z pomocą opiekuna strony | do zrobienia |
 | 10 | Wpisanie adresu zaplecza do strony (`CFG.api`); napisy „wersja robocza” znikają wtedy same | opiekun strony | do zrobienia |
