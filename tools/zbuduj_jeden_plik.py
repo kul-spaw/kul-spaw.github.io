@@ -23,7 +23,7 @@ def tekst(sciezka):
 
 
 def dane(sciezka):
-    plik = os.path.join(SITE, sciezka.replace("media/rolka.mp4", "media/rolka-sd.mp4"))
+    plik = os.path.join(SITE, sciezka.replace("media/rolka-h264.mp4", "media/rolka-sd.mp4"))
     return "data:" + TYPY[os.path.splitext(plik)[1]] + ";base64," + base64.b64encode(open(plik, "rb").read()).decode()
 
 

@@ -35,6 +35,11 @@ sprawdz("święta 2027 (z Poniedziałkiem Wielkanocnym 29.03 i Bożym Ciałem 27
   wolne.join() === "01-01,01-06,03-29,05-01,05-03,05-27,08-15,11-01,11-11,12-24,12-25,12-26" && !dni.some((d) => ctx.swieto(d)), wolne.join());
 S.usl = "wymiana";
 sprawdz("godziny mieszczą się w godzinach otwarcia", dni.every((d) => { const g = ctx.godzinyDnia(d); return g[0] === "09:00" && g.at(-1) <= (d.getDay() === 6 ? "13:30" : "15:30"); }));
+const filmy = [...html.matchAll(/<source src="(media\/[^"]+\.mp4)"/g)].map((m) => m[1]);
+sprawdz("film na stronie jest w H.264 z dźwiękiem AAC i nagłówkiem na początku (gra też na iPhonie)", filmy.length > 0 && filmy.every((f) => {
+  const d = readFileSync(new URL("../site/" + f, import.meta.url));
+  return d.includes("avcC") && d.includes("mp4a") && !d.includes("vpcC") && d.indexOf("moov") < d.indexOf("mdat");
+}), filmy.join());
 const widoczne = html.replace(/<(script|style)[\s\S]*?<\/\1>|<!--[\s\S]*?-->/g, " ").replace(/<[^>]+>/g, " ");
 sprawdz("na stronie nie ma słowa „rezerwacja”: klient tylko wskazuje dogodny termin", !/rezerw/i.test(widoczne), (widoczne.match(/.{30}rezerw.{30}/i) || [""])[0]);
 console.log(bledy ? `\nBłędy: ${bledy}` : "\nWszystkie testy przeszły.");

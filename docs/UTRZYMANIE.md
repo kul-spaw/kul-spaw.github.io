@@ -42,7 +42,9 @@ Pliki są w `site/img/`. Podmiana: nowy plik o tej samej nazwie i podobnych prop
 `slajd1.jpg`, `slajd2.jpg`, `slajd3.jpg` (szerokość 1600 px wystarcza). Punkt ostrości każdego slajdu ustawia
 `--poz` przy znaczniku `img` (np. `62% 22%`: od lewej, od góry).
 
-Film: `site/media/rolka.mp4`. Lżejsza kopia `rolka-sd.mp4` służy tylko do wersji w jednym pliku.
+Film: `site/media/rolka-h264.mp4`. Musi być w formacie H.264 z dźwiękiem AAC, bo wiele telefonów (zwłaszcza iPhone) nie
+odtwarza VP9; pilnuje tego test. `rolka.mp4` to oryginał w VP9, strona go nie używa. Lżejsza kopia `rolka-sd.mp4` służy
+tylko do wersji w jednym pliku.
 
 ## Opinie
 

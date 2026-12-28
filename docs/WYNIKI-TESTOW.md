@@ -86,7 +86,7 @@ Pomiar w Chrome bez okna, lokalnie (bez opóźnień sieci, więc czasy są orien
 | Przesunięcia układu (CLS) | | 0,017 z animacjami (0,001 bez nich); próg „dobrze” to 0,1 |
 
 Największy element pierwszego ekranu (LCP) to zdjęcie banera; ma teraz najwyższy priorytet pobierania.
-Film (4 MB) pobiera się dopiero, gdy klient do niego dojdzie. Biblioteki animacji to dodatkowe 156 KB (około 58 KB po kompresji).
+Film (3,2 MB) pobiera się dopiero, gdy klient do niego dojdzie. Biblioteki animacji to dodatkowe 156 KB (około 58 KB po kompresji).
 
 Co jeszcze można zyskać (nieobowiązkowe):
 
